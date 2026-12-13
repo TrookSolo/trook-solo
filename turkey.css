@@ -8,3 +8,5 @@
 
 /* Exact-only photo placeholders, not substitute imagery */
 .photo-missing .photo-badge{background:#0d2541dc}.near-photo .photo-missing .photo-badge{font-size:.52rem}.detail-cover .photo-missing .photo-badge{font-size:.85rem;padding:6px 12px}
+
+.gphotos{padding:15px;margin:14px 0;border:1px solid #a59369;border-radius:14px}.gphotos-result:not(:empty){margin-top:12px}.gphotos-candidate{border-top:1px solid #a59369;padding:12px 0}.gphotos-candidate .btn{margin:8px}.gphotos-live figure{margin:12px 0;border:1px solid #a59369;padding:8px;border-radius:12px}.gphotos-live img{width:100%;height:auto;border-radius:8px}.gmp-attribution{display:inline-block;font:400 14px Roboto,Arial,sans-serif;white-space:nowrap;letter-spacing:normal;color:#1f1f1f;background:#fff;padding:4px 8px;border-radius:4px}

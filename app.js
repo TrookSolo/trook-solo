@@ -15,7 +15,7 @@ function photoMedia(k,cat,label='',eager=false){const x=photoData.photos[k];if(!
 function missingPhoto(p){return `<div class="photo-media photo-missing" data-missing-place="${esc(p.id)}">${sym(p.cat[0])}<span class="photo-badge">لا توجد صورة موثقة</span></div>`}
 function placePhoto(p,eager=false){const keys=photoData.exact[p.id]||[];return keys.length?photoMedia(keys[0],p.cat[0],photoData.photos[keys[0]].title,eager):missingPhoto(p)}
 function regionPhoto(r){const key=photoData.regions[r.id];return photoMedia(key,'غابات',photoData.photos[key]?.title||'صورة المنطقة')}
-function photoGallery(p){const keys=photoData.exact[p.id]||[];return box(`<h2>صور الوجهة</h2>${keys.length?`<div class="photo-gallery">${keys.map(k=>`<figure>${photoMedia(k,p.cat[0])}<figcaption>${photoCredit(k)}</figcaption></figure>`).join('')}</div>`:`<p>لم تتوفر صورة موثقة لهذا المكان بعينه. لا نستخدم صور وجهات أخرى بديلاً عنها.</p>`}<div class="actions">${ext('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(mapQuery(p)),'شاهد صور هذه الوجهة')}${ext('https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query:mapQuery(p)}),'صور الزوار في الخرائط')}<a class="btn outline" href="photo-credits.html">مصادر الصور والتراخيص</a></div>`)}
+function photoGallery(p){const keys=photoData.exact[p.id]||[];return box(`<h2>صور الوجهة</h2>${keys.length?`<div class="photo-gallery">${keys.map(k=>`<figure>${photoMedia(k,p.cat[0])}<figcaption>${photoCredit(k)}</figcaption></figure>`).join('')}</div>`:`<p>لم تتوفر صورة موثقة لهذا المكان بعينه. لا نستخدم صور وجهات أخرى بديلاً عنها.</p>`}<section class="gphotos" data-google-panel="${esc(p.id)}"><h3>صور الزوار من Google Maps</h3><p>عرض مباشر اختياري من Google Maps، يتطلب مفتاح API وفوترة. لا ننزّل هذه الصور إلى المشروع. اختر النتيجة الصحيحة قبل عرض الصور.</p><button type="button" class="btn gold" data-google-search="${esc(p.id)}">عرض صور Google Maps</button><div class="gphotos-result" aria-live="polite"></div><small><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">خصوصية Google</a> · <a href="https://www.google.com/intl/en_us/help/terms_maps/" target="_blank" rel="noopener noreferrer">شروط Google Maps</a></small></section><div class="actions">${ext('https://www.google.com/search?tbm=isch&q='+encodeURIComponent(mapQuery(p)),'شاهد صور هذه الوجهة')}${ext('https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query:mapQuery(p)}),'صور الزوار في الخرائط')}<a class="btn outline" href="photo-credits.html">مصادر الصور والتراخيص</a></div>`)}
 function categoryPhotos(){return `<div class="photo-category-grid">${Object.entries(photoData.categories).map(([cat,k])=>`<a href="#explore?cat=${encodeURIComponent(cat)}">${photoMedia(k,cat)}<strong>${esc(cat)}</strong></a>`).join('')}</div>`}
 // Keep fallback artwork visible until a genuine image has loaded. No broken-image icon.
 document.addEventListener('load',e=>{if(e.target.matches?.('img.destination-photo'))e.target.closest('.photo-media')?.classList.add('loaded')},true);
@@ -66,3 +66,37 @@ document.addEventListener('submit',e=>{let f=e.target;if(!['heroSearch','filters
 document.addEventListener('input',e=>{if(e.target.form?.id==='filters'){limit=24;resultList()}if(e.target.form?.id==='budgetForm')calc()});
 document.addEventListener('change',async e=>{if(e.target.form?.id==='filters'){limit=24;resultList()}if(e.target.id==='restore'){try{let x=JSON.parse(await e.target.files[0].text());if(x.version!==1||!Array.isArray(x.visited)||!Array.isArray(x.favs)||!Array.isArray(x.trip))throw Error();visited=new Set(arr(x.visited));favs=new Set(arr(x.favs));trip=[...new Set(arr(x.trip))];persist('trook-visited-v1',[...visited]);persist('trook-v2',[...favs]);persist('trook-trip',trip);if(x.budget&&typeof x.budget==='object')persist('trook-tr-budget',x.budget);toast('تمت استعادة البيانات');render(false)}catch{toast('ملف النسخة الاحتياطية غير صالح')}}});
 window.addEventListener('hashchange',()=>{selectedRoute.clear();limit=24;render()});window.addEventListener('load',()=>{if('serviceWorker'in navigator&&/^https?:$/.test(location.protocol))navigator.serviceWorker.register('./sw.js').catch(()=>{})});render();
+
+// Optional, live Google Maps gallery. No automatic requests or photo caching.
+let gmapsLoad;
+function googleLibrary(){
+ if(gmapsLoad)return gmapsLoad;
+ const key=window.prompt('أدخل مفتاح Maps JavaScript API المقيّد بموقعك. هذه الخدمة قد تترتب عليها رسوم. لا ترسل المفتاح لأي شخص.');
+ if(!key||!key.trim())return Promise.reject(new Error('لم يتم إدخال المفتاح. يمكنك استخدام رابط صور Google مجاناً.'));
+ if(!/^AIza[\w-]+$/.test(key.trim()))return Promise.reject(new Error('صيغة المفتاح غير صحيحة.'));
+ gmapsLoad=new Promise((resolve,reject)=>{
+  const script=document.createElement('script');const cb='trookGoogleReady';
+  const timeout=setTimeout(()=>{reject(new Error('تعذر الاتصال بخدمة Google.'));script.remove();delete window[cb]},30000);
+  window[cb]=async()=>{clearTimeout(timeout);delete window[cb];try{resolve(await google.maps.importLibrary('places'))}catch(e){reject(e)}};
+  script.onerror=()=>{clearTimeout(timeout);script.remove();delete window[cb];reject(new Error('تعذر تحميل Google Maps.'))};
+  script.src='https://maps.googleapis.com/maps/api/js?'+new URLSearchParams({key:key.trim(),v:'weekly',loading:'async',callback:cb,language:'tr',region:'TR'});script.async=true;document.head.append(script);
+ }).catch(e=>{gmapsLoad=undefined;throw e});return gmapsLoad;
+}
+function gLink(url,label){const a=document.createElement('a');a.textContent=label;try{const u=new URL(url);if(u.protocol==='https:'){a.href=u.href;a.target='_blank';a.rel='noopener noreferrer'}}catch{}return a}
+function gAttribution(){const d=document.createElement('span');d.className='gmp-attribution';d.translate=false;d.textContent='Google Maps';return d}
+function gMessage(node,message){node.replaceChildren(document.createTextNode(message))}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-google-search]');if(!b)return;
+ const panel=b.closest('[data-google-panel]'),out=panel.querySelector('.gphotos-result'),p=byId.get(b.dataset.googleSearch);if(!p)return;
+ b.disabled=true;gMessage(out,'جاري البحث…');
+ try{
+  const {Place}=await googleLibrary();
+  const {places:matches}=await Place.searchByText({textQuery:mapQuery(p),fields:['id','displayName','formattedAddress','googleMapsUri'],maxResultCount:5,region:'tr',language:'tr'});
+  out.replaceChildren(gAttribution());
+  if(!matches?.length){out.append(document.createTextNode(' — لم يتم العثور على نتيجة.'));return}
+  const hint=document.createElement('p');hint.textContent='اختر المكان المطابق بالاسم والعنوان؛ النتائج ليست صوراً مؤكدة للوجهة حتى تختارها.';out.append(hint);
+  for(const match of matches){const row=document.createElement('div');row.className='gphotos-candidate';const text=document.createElement('p');text.textContent=[match.displayName,match.formattedAddress].filter(Boolean).join(' — ');const choose=document.createElement('button');choose.type='button';choose.className='btn outline';choose.textContent='عرض صور هذه النتيجة';row.append(text,gLink(match.googleMapsUri,'تحقق في الخرائط'),choose);out.append(row);
+   choose.onclick=async()=>{choose.disabled=true;const photosBox=document.createElement('div');photosBox.className='gphotos-live';row.append(photosBox);gMessage(photosBox,'جاري تحميل الصور…');try{await match.fetchFields({fields:['photos']});photosBox.replaceChildren(gAttribution());if(!match.photos?.length){photosBox.append(document.createTextNode(' — لا توجد صور متاحة.'));return}for(const photo of match.photos.slice(0,3)){const figure=document.createElement('figure');const img=document.createElement('img');img.src=photo.getURI({maxWidth:900,maxHeight:600});img.alt=match.displayName||'صورة المكان';img.loading='lazy';img.onerror=()=>{img.replaceWith(document.createTextNode('الصورة غير متاحة الآن.'))};const cap=document.createElement('figcaption');cap.append(gAttribution());for(const author of photo.authorAttributions||[]){cap.append(document.createTextNode(' · '),gLink(author.uri,author.displayName||'المصور'))}cap.append(document.createElement('br'),gLink(photo.googleMapsURI||match.googleMapsUri,'عرض المصدر في Google Maps'));figure.append(img,cap);photosBox.append(figure)}}catch{gMessage(photosBox,'تعذر عرض الصور. تحقق من تفعيل Places API (New) والفوترة وقيود المفتاح.')} };
+  }
+ }catch(err){gMessage(out,err.message?.includes('المفتاح')?err.message:'تعذر البحث. تحقق من اتصالك وتفعيل Maps JavaScript API وPlaces API (New) والفوترة وقيود المفتاح.')}finally{b.disabled=false}
+});
