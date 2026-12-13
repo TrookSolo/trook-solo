@@ -1,0 +1,64 @@
+name: Publish TROOK with photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: trook-pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow
+      - name: Find additional exact photo sources
+        run: python discover_photos.py
+      - name: Search Wikimedia Commons for all remaining destinations
+        run: python commons_bulk.py
+      - name: Restore previously downloaded image files
+        uses: actions/cache@v4
+        with:
+          path: photos
+          key: trook-webp-v7-${{ hashFiles('photo-catalog.json') }}
+          restore-keys: |
+            trook-webp-v7-
+      - name: Download photos and make WebP files
+        run: python download_photos.py
+      - uses: actions/configure-pages@v5
+      - name: Assemble website
+        run: |
+          mkdir -p _site
+          cp index.html directory.html photo-credits.html style.css turkey.css data.js app.js photos.js photos-local.js photos-local.json photo-coverage.json photo-catalog.json photo-review.html app.webmanifest sw.js mark.svg icon192.png icon512.png licenses.txt .nojekyll _site/
+          if [ -d photos ]; then mkdir -p _site/photos; find photos -maxdepth 1 -name '*.webp' -exec cp {} _site/photos/ \; ; fi
+      - name: Save complete website and photo reports
+        uses: actions/upload-artifact@v4
+        with:
+          name: TROOK-ready-website
+          path: |
+            _site/
+            discovery-report.json
+            download-report.json
+            commons-discovery-report.json
+          include-hidden-files: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
