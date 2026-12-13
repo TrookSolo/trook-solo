@@ -1,1 +1,1 @@
-# trook-solo
+ارفع جميع الملفات إلى مستودع GitHub ثم Settings > Pages > Deploy from a branch > main / root. افتح الرابط في Safari. سجل الزيارات محلي على المتصفح ولا يتزامن بين الأجهزة. الخرائط والحجوزات تحتاج الإنترنت.
