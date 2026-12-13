@@ -1,0 +1,1 @@
+window.TROOK_LOCAL_PHOTOS={};

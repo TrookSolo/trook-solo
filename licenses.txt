@@ -1,0 +1,483 @@
+adhan.txt
+The MIT License (MIT)
+
+Copyright (c) 2016 Batoul Apps
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+leaflet.txt
+BSD 2-Clause License
+
+Copyright (c) 2010-2023, Volodymyr Agafonkin
+Copyright (c) 2010-2011, CloudMade
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+lucide-static.txt
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+fontsource-variable-plus-jakarta-sans.txt
+Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans) PlusJakartaSans-Italic[wght].ttf: Copyright 2020 The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+fontsource-variable-alexandria.txt
+Copyright 2022 The Alexandria Project Authors (https://github.com/Gue3bara/Alexandria)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Morskie Oko o poranku.jpg • Aneta Pawska • https://commons.wikimedia.org/wiki/File:Morskie_Oko_o_poranku.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+DJI 0352 Wawel.jpg • Pawelsuder • https://commons.wikimedia.org/wiki/File:DJI_0352_Wawel.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Market Square Warsaw (22594p) (cropped).jpg • Rhododendrites • https://commons.wikimedia.org/wiki/File:Market_Square_Warsaw_%2822594p%29_%28cropped%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Calle Dlugie Pobrzeze, Gdansk, Polonia, 2013-05-20, DD 06.jpg • Diego Delso, delso.photo • https://commons.wikimedia.org/wiki/File:Calle_Dlugie_Pobrzeze%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_06.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Wroclaw - Ostrow Tumski.jpg • Jar.ciurus • https://commons.wikimedia.org/wiki/File:Wroclaw_-_Ostrow_Tumski.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Hala Gąsienicowa - sierpień.jpg • Aneta Pawska • https://commons.wikimedia.org/wiki/File:Hala_G%C4%85sienicowa_-_sierpie%C5%84.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Willa drewn. „Koliba”, Zakopane, A-1125 M 01.jpg • Piotrekwas • https://commons.wikimedia.org/wiki/File:Willa_drewn._%E2%80%9EKoliba%E2%80%9D%2C_Zakopane%2C_A-1125_M_01.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Stary Rynek w Poznaniu, widok z drona (cropped).jpg • Aneta Pawska • https://commons.wikimedia.org/wiki/File:Stary_Rynek_w_Poznaniu%2C_widok_z_drona_%28cropped%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Izrael Poznański Palace in Łódź 04 (cropped).jpg • Derbrauni • https://commons.wikimedia.org/wiki/File:Izrael_Pozna%C5%84ski_Palace_in_%C5%81%C3%B3d%C5%BA_04_%28cropped%29.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Spodek.4.jpg • Natalia Padoł • https://commons.wikimedia.org/wiki/File:Spodek.4.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Sopot Molo and main square 2024 aerial.jpg • Emptywords • https://commons.wikimedia.org/wiki/File:Sopot_Molo_and_main_square_2024_aerial.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+00 sea towers (April 2018).jpg • Kontrola • https://commons.wikimedia.org/wiki/File:00_sea_towers_%28April_2018%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Lublin Panorama.jpg • Kanion • https://commons.wikimedia.org/wiki/File:Lublin_Panorama.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Stare Miasto, Ratusz Staromiejski w Toruniu.jpg • Domun • https://commons.wikimedia.org/wiki/File:Stare_Miasto%2C_Ratusz_Staromiejski_w_Toruniu.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Αλατωρυχεία Βιελίτσκα 5021.jpg • C messier • https://commons.wikimedia.org/wiki/File:%CE%91%CE%BB%CE%B1%CF%84%CF%89%CF%81%CF%85%CF%87%CE%B5%CE%AF%CE%B1_%CE%92%CE%B9%CE%B5%CE%BB%CE%AF%CF%84%CF%83%CE%BA%CE%B1_5021.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Zespół Zamku Krzyżackiego MALBORK 01.jpg • Gregy • https://commons.wikimedia.org/wiki/File:Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Zabytkowykościółek.jpg • Łukasz Goryl • https://commons.wikimedia.org/wiki/File:Zabytkowyko%C5%9Bci%C3%B3%C5%82ek.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Chochołów.jpg • Aotearoa • https://commons.wikimedia.org/wiki/File:Chocho%C5%82%C3%B3w.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+PL Szczawnica Plac Dietla 1.JPG • Happa • https://commons.wikimedia.org/wiki/File:PL_Szczawnica_Plac_Dietla_1.JPG • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Karpacz- zespol kosciola Wang.jpg • Jar.ciurus • https://commons.wikimedia.org/wiki/File:Karpacz-_zespol_kosciola_Wang.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Jezioro Dadaj by RecDronepl.jpg • Mkulikowski • https://commons.wikimedia.org/wiki/File:Jezioro_Dadaj_by_RecDronepl.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Bialowieza National Park in Poland0029.JPG • Jacek Karczmarz • https://commons.wikimedia.org/wiki/File:Bialowieza_National_Park_in_Poland0029.JPG • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Krakow Rynek Glowny panorama 2.jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:Krakow_Rynek_Glowny_panorama_2.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+20200516 Sukiennice w Krakowie 0909 9963.jpg • Jakub Hałun • https://commons.wikimedia.org/wiki/File:20200516_Sukiennice_w_Krakowie_0909_9963.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Planty Park, autumn, Old Town, Krakow, Poland.jpg • Zygmunt Put Zetpe0202 • https://commons.wikimedia.org/wiki/File:Planty_Park%2C_autumn%2C_Old_Town%2C_Krakow%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Pałac w Wilanowie 1.jpg • Luuuki87 • https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_w_Wilanowie_1.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Plac Narutowicza Warsaw 2023 skyline aerial.jpg • Emptywords • https://commons.wikimedia.org/wiki/File:Plac_Narutowicza_Warsaw_2023_skyline_aerial.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Wroclaw Ratusz.jpg • Merangs • https://commons.wikimedia.org/wiki/File:Wroclaw_Ratusz.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Gdańsk Main Town Hall 2015 001.jpg • Photograph by Mike Peel ( www.mikepeel.net ). • https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Main_Town_Hall_2015_001.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Kościelec view 6.jpg • kallerna • https://commons.wikimedia.org/wiki/File:Ko%C5%9Bcielec_view_6.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Castle Square (22271p).jpg • Rhododendrites • https://commons.wikimedia.org/wiki/File:Castle_Square_%2822271p%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Morskie Oko, widok na Mięguszowieckie Szczyty.jpg • Aneta Pawska • https://commons.wikimedia.org/wiki/File:Morskie_Oko%2C_widok_na_Mi%C4%99guszowieckie_Szczyty.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Dolina Pieciu Stawow Polskich 2023-09-08.jpg • Faxe • https://commons.wikimedia.org/wiki/File:Dolina_Pieciu_Stawow_Polskich_2023-09-08.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Tatra Hike 2023-09-08.jpg • Faxe • https://commons.wikimedia.org/wiki/File:Tatra_Hike_2023-09-08.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Czarny Staw i Morskie Oko widok z Rysów.jpg • Ket71 • https://commons.wikimedia.org/wiki/File:Czarny_Staw_i_Morskie_Oko_widok_z_Rys%C3%B3w.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Zakopane at night.jpg • Mgiganteus • https://commons.wikimedia.org/wiki/File:Zakopane_at_night.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+Royal Castle Warsaw Aerial Toni Klemm 2025 2500px.jpg • Toniklemm • https://commons.wikimedia.org/wiki/File:Royal_Castle_Warsaw_Aerial_Toni_Klemm_2025_2500px.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Kolumna Zygmunta III Wazy,Warszawa.jpg • Voyager747 • https://commons.wikimedia.org/wiki/File:Kolumna_Zygmunta_III_Wazy%2CWarszawa.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Barbakan w Warszawie - 03.jpg • Carlos Delgado • https://commons.wikimedia.org/wiki/File:Barbakan_w_Warszawie_-_03.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Pomnik Syreny i strona Dekerta Rynek Starego Miasta w Warszawie 2020.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Pomnik_Syreny_i_strona_Dekerta_Rynek_Starego_Miasta_w_Warszawie_2020.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Multimedialny Park Fontann Warszawa.JPG • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Multimedialny_Park_Fontann_Warszawa.JPG • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Pałac na Wodzie,Łazienki Królewskie,Warszawa.jpg • Voyager747 • https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_na_Wodzie%2C%C5%81azienki_Kr%C3%B3lewskie%2CWarszawa.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Pomnik Chopina w Warszawie.jpg • Cezary Piwowarski • https://commons.wikimedia.org/wiki/File:Pomnik_Chopina_w_Warszawie.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Pałac na wyspie, Łazienki Królewskie, Warszawa 2021.jpg • Maciej Rolkowski • https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_na_wyspie%2C_%C5%81azienki_Kr%C3%B3lewskie%2C_Warszawa_2021.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Pałac Kultury i Nauki 24-05-2026.jpg • Maciurella • https://commons.wikimedia.org/wiki/File:Pa%C5%82ac_Kultury_i_Nauki_24-05-2026.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Muzeum Powstania Warszawskiego 2023.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Muzeum_Powstania_Warszawskiego_2023.jpg • CC BY 3.0 pl • https://creativecommons.org/licenses/by/3.0/pl/deed.en
+Warszawa Centrum Nauki Kopernik (dron).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Warszawa_Centrum_Nauki_Kopernik_%28dron%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Warsaw University rooftop garden (22537p).jpg • Rhododendrites • https://commons.wikimedia.org/wiki/File:Warsaw_University_rooftop_garden_%2822537p%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Warszawa-Ogród Saski fontanna.jpg • Marcin Białek • https://commons.wikimedia.org/wiki/File:Warszawa-Ogr%C3%B3d_Saski_fontanna.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Grob Nieznanego Zołnierza w Warszawie 2010 (2).JPG • Alina Zienowicz Ala z • https://commons.wikimedia.org/wiki/File:Grob_Nieznanego_Zo%C5%82nierza_w_Warszawie_2010_%282%29.JPG • Public domain • https://creativecommons.org/publicdomain/mark/1.0/
+Muzeum Narodowe w Warszawie - panoramio - Mister No.jpg • Mister No • https://commons.wikimedia.org/wiki/File:Muzeum_Narodowe_w_Warszawie_-_panoramio_-_Mister_No.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Museum of the History of Polish Jews in Warsaw building 0011.jpg • Wojciech Kryński • https://commons.wikimedia.org/wiki/File:Museum_of_the_History_of_Polish_Jews_in_Warsaw_building_0011.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Bulwary wiślane w Warszawie 2017a.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Bulwary_wi%C5%9Blane_w_Warszawie_2017a.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Warszawa kladka przez Wisle (dron).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Warszawa_kladka_przez_Wisle_%28dron%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Żubr europejski w warszawskim zoo.jpg • Gknor • https://commons.wikimedia.org/wiki/File:%C5%BBubr_europejski_w_warszawskim_zoo.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Fotoplastikon Warszawski 2025a.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Fotoplastikon_Warszawski_2025a.jpg • CC BY 3.0 pl • https://creativecommons.org/licenses/by/3.0/pl/deed.en
+Front facade of Hala Koszyki, Warsaw, Poland.jpg • Chris Olszewski • https://commons.wikimedia.org/wiki/File:Front_facade_of_Hala_Koszyki%2C_Warsaw%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Warszawa Zlote Tarasy (dron).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Warszawa_Zlote_Tarasy_%28dron%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Warszawa, Park Skaryszewski z góry.jpg • Adam Kliczek, memoriesstay.com • https://commons.wikimedia.org/wiki/File:Warszawa%2C_Park_Skaryszewski_z_g%C3%B3ry.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Warszawa Ogród Krasinskich (dron).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Warszawa_Ogr%C3%B3d_Krasinskich_%28dron%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Wawel (4).jpg • Monika Towiańska • https://commons.wikimedia.org/wiki/File:Wawel_%284%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Church of Our Lady Assumed into Heaven, 5 Mariacki square, Old Town, Kraków, Poland.jpg • Zygmunt Put • https://commons.wikimedia.org/wiki/File:Church_of_Our_Lady_Assumed_into_Heaven%2C_5_Mariacki_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+20200516 Wieża Ratuszowa i Sukiennice w Krakowie 0943 9990.jpg • Jakub Hałun • https://commons.wikimedia.org/wiki/File:20200516_Wie%C5%BCa_Ratuszowa_i_Sukiennice_w_Krakowie_0943_9990.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Kramy Bogate w podziemiach Rynku w Krakowie.JPG • bazylek100 / Robin • https://commons.wikimedia.org/wiki/File:Kramy_Bogate_w_podziemiach_Rynku_w_Krakowie.JPG • CC BY 2.0 • https://creativecommons.org/licenses/by/2.0
+St. Florian's Gate, Pijarska street, Old Town, Krakow, Poland.jpg • Zygmunt Put Zetpe0202 • https://commons.wikimedia.org/wiki/File:St._Florian%27s_Gate%2C_Pijarska_street%2C_Old_Town%2C_Krakow%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Barbican, Florian Gate and Planty Park, Basztowa Street, Old Town, Kraków, Poland.jpg • Jeremiah Z. Cockroach • https://commons.wikimedia.org/wiki/File:Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Wawel katedra2.jpg • Jar.ciurus • https://commons.wikimedia.org/wiki/File:Wawel_katedra2.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Wawel 2010-6.JPG • Artico2 • https://commons.wikimedia.org/wiki/File:Wawel_2010-6.JPG • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Jagiellonian University Collegium Maius, courtyard, 15 Jagiellońska Street, Old Town, Kraków, Poland.jpg • Jeremiah Z. Cockroach • https://commons.wikimedia.org/wiki/File:Jagiellonian_University_Collegium_Maius%2C_courtyard%2C_15_Jagiello%C5%84ska_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Czartoryski Palace, 17-19 świętego Jana street, Old Town, Kraków, Poland.jpg • Zygmunt Put • https://commons.wikimedia.org/wiki/File:Czartoryski_Palace%2C_17-19_%C5%9Bwi%C4%99tego_Jana_street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+GmachGłównyMuzeumNarodowego-Aleja3Maja1-Krowodrza-POL, Kraków.jpg • Mach240390 • https://commons.wikimedia.org/wiki/File:GmachG%C5%82%C3%B3wnyMuzeumNarodowego-Aleja3Maja1-Krowodrza-POL%2C_Krak%C3%B3w.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Wolnica Square and former city hall of Kazimierz, view from E, Kazimierz, Kraków, Poland.jpg • Jeremiah Z. Cockroach • https://commons.wikimedia.org/wiki/File:Wolnica_Square_and_former_city_hall_of_Kazimierz%2C_view_from_E%2C_Kazimierz%2C_Krak%C3%B3w%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Alte Synagoge (Krakau).jpg • Marco Almbauer • https://commons.wikimedia.org/wiki/File:Alte_Synagoge_%28Krakau%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Bernatek footbridge (view from E), Krakow, Poland.jpg • Zygmunt Put Zetpe0202 • https://commons.wikimedia.org/wiki/File:Bernatek_footbridge_%28view_from_E%29%2C_Krakow%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+PlacBohaterówGetta-Podgórze-POL, Kraków.jpg • Mach240390 • https://commons.wikimedia.org/wiki/File:PlacBohater%C3%B3wGetta-Podg%C3%B3rze-POL%2C_Krak%C3%B3w.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Schindler’s factory, Kraków, 2011.jpg • Jennifer Boyer • https://commons.wikimedia.org/wiki/File:Schindler%E2%80%99s_factory%2C_Krak%C3%B3w%2C_2011.jpg • CC BY 2.0 • https://creativecommons.org/licenses/by/2.0
+Krakow 2006 195.jpg • Wizzard • https://commons.wikimedia.org/wiki/File:Krakow_2006_195.jpg • Public domain • https://creativecommons.org/publicdomain/mark/1.0/
+Wschód słońca nad Kopcem Krakusa 02.jpg • Piotr Pawelczyk • https://commons.wikimedia.org/wiki/File:Wsch%C3%B3d_s%C5%82o%C5%84ca_nad_Kopcem_Krakusa_02.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+ZalewZakrzówek-WidokOdZachodu-POL, Kraków.jpg • Mach240390 • https://commons.wikimedia.org/wiki/File:ZalewZakrz%C3%B3wek-WidokOdZachodu-POL%2C_Krak%C3%B3w.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Plac Centralny w rytmie symetrii.jpg • Ptaszek747 • https://commons.wikimedia.org/wiki/File:Plac_Centralny_w_rytmie_symetrii.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Nowa Huta Lake,Nowa Huta, Krakow, Poland.JPG • Zygmunt Put • https://commons.wikimedia.org/wiki/File:Nowa_Huta_Lake%2CNowa_Huta%2C_Krakow%2C_Poland.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Botanical garden Krakow (2006-05-13) 04.jpg • Iwona Grabska • https://commons.wikimedia.org/wiki/File:Botanical_garden_Krakow_%282006-05-13%29_04.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+20240511 133116 Muzeum Lotnictwa w Krakowie 04.jpg • Dwxn • https://commons.wikimedia.org/wiki/File:20240511_133116_Muzeum_Lotnictwa_w_Krakowie_04.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Struthio camelus, Kraków Zoo.JPG • Mateusz Giełczyński • https://commons.wikimedia.org/wiki/File:Struthio_camelus%2C_Krak%C3%B3w_Zoo.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+2024 Opactwo Benedyktynów w Tyńcu 4.jpg • Denrike • https://commons.wikimedia.org/wiki/File:2024_Opactwo_Benedyktyn%C3%B3w_w_Ty%C5%84cu_4.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Krakow Blonia (Meadow) view to W,Krakow,Poland.jpg • Zygmunt Put Zetpe0202 • https://commons.wikimedia.org/wiki/File:Krakow_Blonia_%28Meadow%29_view_to_W%2CKrakow%2CPoland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+7629vik Gdańsk, fontanna Neptuna. Foto Barbara Maliszewska.jpg • Barbara Maliszewska • https://commons.wikimedia.org/wiki/File:7629vik_Gda%C5%84sk%2C_fontanna_Neptuna._Foto_Barbara_Maliszewska.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Corte Artus, Gdansk, Polonia, 2013-05-20, DD 03.jpg • Diego Delso, delso.photo • https://commons.wikimedia.org/wiki/File:Corte_Artus%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_03.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Gdańsk view 14.jpg • Sirleonidas • https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_view_14.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+SM Gdańsk Wielki Młyn (2) ID 635793.jpg • Sławomir Milejski • https://commons.wikimedia.org/wiki/File:SM_Gda%C5%84sk_Wielki_M%C5%82yn_%282%29_ID_635793.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Europejskie Centrum Solidarności, Gdańsk, maj 2025.jpg • Gdansk2007 • https://commons.wikimedia.org/wiki/File:Europejskie_Centrum_Solidarno%C5%9Bci%2C_Gda%C5%84sk%2C_maj_2025.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Museum WWII 2.jpg • Jroepstorff • https://commons.wikimedia.org/wiki/File:Museum_WWII_2.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Molo Brzezno Gdansk 2022 aerial.jpg • Emptywords • https://commons.wikimedia.org/wiki/File:Molo_Brzezno_Gdansk_2022_aerial.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Oliwa Zoo brama.JPG • Pumeks • https://commons.wikimedia.org/wiki/File:Oliwa_Zoo_brama.JPG • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Brosen jarmark dominikanski 2006.jpg • Brosen • https://commons.wikimedia.org/wiki/File:Brosen_jarmark_dominikanski_2006.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+Wroclaw plac solny.jpg • Taw • https://commons.wikimedia.org/wiki/File:Wroclaw_plac_solny.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Pomnik Anonimowego Przechodnia we Wrocławiu.JPG • ZzaniazZ • https://commons.wikimedia.org/wiki/File:Pomnik_Anonimowego_Przechodnia_we_Wroc%C5%82awiu.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Wroclaw - Hala Stulecia z fontanna.jpg • Jar.ciurus • https://commons.wikimedia.org/wiki/File:Wroclaw_-_Hala_Stulecia_z_fontanna.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Wrocławska fontanna Piotr Walczak2.jpg • Piotr Walczak & Konradr • https://commons.wikimedia.org/wiki/File:Wroc%C5%82awska_fontanna_Piotr_Walczak2.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Japanese garden Wroclaw bridge.jpg • Puchatech K. • https://commons.wikimedia.org/wiki/File:Japanese_garden_Wroclaw_bridge.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Afrykarium tunel.jpg • Lower Silesia • https://commons.wikimedia.org/wiki/File:Afrykarium_tunel.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Wrocław, budynek Panoramy Racławickiej DZolopa 2019-07-21 094925 0658.jpg • Daniel.zolopa • https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw%2C_budynek_Panoramy_Rac%C5%82awickiej_DZolopa_2019-07-21_094925_0658.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Wroclaw Muzeum.jpg • Fotoomnia • https://commons.wikimedia.org/wiki/File:Wroclaw_Muzeum.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Hala Targowa Wrocław (2026-03-14).jpg • Olgierd Rudak • https://commons.wikimedia.org/wiki/File:Hala_Targowa_Wroc%C5%82aw_%282026-03-14%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Ogród Botaniczny - widok na staw fot BMaliszewska.jpg • Barbara Maliszewska • https://commons.wikimedia.org/wiki/File:Ogr%C3%B3d_Botaniczny_-_widok_na_staw_fot_BMaliszewska.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Poland-00566 - Legend (30068136760).jpg • Dennis G. Jarvis (archer10) • https://commons.wikimedia.org/wiki/File:Poland-00566_-_Legend_%2830068136760%29.jpg • CC BY-SA 2.0 • https://creativecommons.org/licenses/by-sa/2.0
+Zamek Cesarski w Poznaniu, fasada od strony ogrodu zamkowego (cropped).jpg • Dawid Wdowczyk • https://commons.wikimedia.org/wiki/File:Zamek_Cesarski_w_Poznaniu%2C_fasada_od_strony_ogrodu_zamkowego_%28cropped%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Poznań, Brama Poznania (straighten) (cropped).jpg • Ijanczuk • https://commons.wikimedia.org/wiki/File:Pozna%C5%84%2C_Brama_Poznania_%28straighten%29_%28cropped%29.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Cytadela Poznań wejście główne.jpg • Rzuwig • https://commons.wikimedia.org/wiki/File:Cytadela_Pozna%C5%84_wej%C5%9Bcie_g%C5%82%C3%B3wne.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Start 2000 Lake Malta Poznan 2015.jpg • Felouch Kotek • https://commons.wikimedia.org/wiki/File:Start_2000_Lake_Malta_Poznan_2015.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Termy Maltańskie 01.JPG • Rzuwig • https://commons.wikimedia.org/wiki/File:Termy_Malta%C5%84skie_01.JPG • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Malta-Ski Poznań RB1.JPG • Radomil • https://commons.wikimedia.org/wiki/File:Malta-Ski_Pozna%C5%84_RB1.JPG • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Stary Browar w Poznaniu widziany z Uniwersytetu Ekonomicznego.jpg • (anonimowy/anonymous) • https://commons.wikimedia.org/wiki/File:Stary_Browar_w_Poznaniu_widziany_z_Uniwersytetu_Ekonomicznego.jpg • Public domain • https://creativecommons.org/publicdomain/mark/1.0/
+Fara Poznan Fasada.jpg • Radomil • https://commons.wikimedia.org/wiki/File:Fara_Poznan_Fasada.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Piotrkowska Street in Łodź during the celebrations of the 600th anniversary of granting Łódź city rights.jpg • WrS.tm.pl • https://commons.wikimedia.org/wiki/File:Piotrkowska_Street_in_%C5%81od%C5%BA_during_the_celebrations_of_the_600th_anniversary_of_granting_%C5%81%C3%B3d%C5%BA_city_rights.jpg • Public domain • https://creativecommons.org/publicdomain/mark/1.0/
+Pasaż Róży Łódź 01.jpg • Derbrauni • https://commons.wikimedia.org/wiki/File:Pasa%C5%BC_R%C3%B3%C5%BCy_%C5%81%C3%B3d%C5%BA_01.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Aleja Gwiazd w Łodzi.jpg • Derbrauni • https://commons.wikimedia.org/wiki/File:Aleja_Gwiazd_w_%C5%81odzi.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Muzeum Kanału Dętka.JPG • Arewicz • https://commons.wikimedia.org/wiki/File:Muzeum_Kana%C5%82u_D%C4%99tka.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Rynek Manufaktury (cropped).jpg • Michał Węzowski • https://commons.wikimedia.org/wiki/File:Rynek_Manufaktury_%28cropped%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Lodz Biala Fabryka (3).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Lodz_Biala_Fabryka_%283%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Księzy Młyn 2024.jpg • Zakochaj się w Łodzi • https://commons.wikimedia.org/wiki/File:Ksi%C4%99zy_M%C5%82yn_2024.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Pałac, ob. Muzeum Kinematografii.jpg • Olchasosna • https://commons.wikimedia.org/wiki/File:Pa%C5%82ac%2C_ob._Muzeum_Kinematografii.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Park Źródliska w Łodzi.jpg • Darekm135 • https://commons.wikimedia.org/wiki/File:Park_%C5%B9r%C3%B3dliska_w_%C5%81odzi.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+ZOO Lodz tunel.jpg • Kapitel • https://commons.wikimedia.org/wiki/File:ZOO_Lodz_tunel.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Katowice nowe Muzeum Śląskie.JPG • Marek Mróz • https://commons.wikimedia.org/wiki/File:Katowice_nowe_Muzeum_%C5%9Al%C4%85skie.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Nikisz 2013.JPG • Spitfire303 • https://commons.wikimedia.org/wiki/File:Nikisz_2013.JPG • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Katowice osiedle robotnicze Giszowiec.JPG • Ewkaa • https://commons.wikimedia.org/wiki/File:Katowice_osiedle_robotnicze_Giszowiec.JPG • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Dolina Trzech Stawów.jpg • Thepoweroflight • https://commons.wikimedia.org/wiki/File:Dolina_Trzech_Staw%C3%B3w.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Katowicki rynek 02.jpg • Julia Szymańczyk • https://commons.wikimedia.org/wiki/File:Katowicki_rynek_02.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Muzeum Historii Katowic.jpg • Michał Bulsa • https://commons.wikimedia.org/wiki/File:Muzeum_Historii_Katowic.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Katowice Muzeum Walcownia 17.jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:Katowice_Muzeum_Walcownia_17.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Katowice archikatedra aerial 2026.jpg • Adrian Tync • https://commons.wikimedia.org/wiki/File:Katowice_archikatedra_aerial_2026.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Bohaterów Monte Cassino - panoramio - Mister No.jpg • Mister No • https://commons.wikimedia.org/wiki/File:Bohater%C3%B3w_Monte_Cassino_-_panoramio_-_Mister_No.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Sopot Krzywy Domek.jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:Sopot_Krzywy_Domek.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Faro, Plaza Zdrojowy, Sopot, Polonia, 2013-05-22, DD 02.jpg • Diego Delso, delso.photo • https://commons.wikimedia.org/wiki/File:Faro%2C_Plaza_Zdrojowy%2C_Sopot%2C_Polonia%2C_2013-05-22%2C_DD_02.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+OL wiki.jpg • Opera Leśna_materiały promo • https://commons.wikimedia.org/wiki/File:OL_wiki.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Beach of Sopot.jpg • DerHexer • https://commons.wikimedia.org/wiki/File:Beach_of_Sopot.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Akwarium Gdyńskie 2025.jpg • K.wroble • https://commons.wikimedia.org/wiki/File:Akwarium_Gdy%C5%84skie_2025.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Dar Pomorza, Sea Towers, Marina Yacht Park.jpg • Jack twister • https://commons.wikimedia.org/wiki/File:Dar_Pomorza%2C_Sea_Towers%2C_Marina_Yacht_Park.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Dworzec Morski Gdynia (cropped)2.jpg • ThomasLel • https://commons.wikimedia.org/wiki/File:Dworzec_Morski_Gdynia_%28cropped%292.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Klif Orłowski z boku od mola 2021-03-28.jpg • Maciej Nux • https://commons.wikimedia.org/wiki/File:Klif_Or%C5%82owski_z_boku_od_mola_2021-03-28.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Zakopane - ul Krupowki (2).JPG • Jonathanawhite at English Wikipedia • https://commons.wikimedia.org/wiki/File:Zakopane_-_ul_Krupowki_%282%29.JPG • Public domain • https://creativecommons.org/publicdomain/mark/1.0/
+Zakopane kolej na Gubalowke 3.jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:Zakopane_kolej_na_Gubalowke_3.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Zakopane Gubalowka dron (1).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Zakopane_Gubalowka_dron_%281%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Zakopane Wielka Krokiew dron (1).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Zakopane_Wielka_Krokiew_dron_%281%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Muzeum Karola Szymanowskiego w willi Atma w Zakopanem, fot. K. Schubert MIK 2019 (49141306542).jpg • mik Krakow • https://commons.wikimedia.org/wiki/File:Muzeum_Karola_Szymanowskiego_w_willi_Atma_w_Zakopanem%2C_fot._K._Schubert_MIK_2019_%2849141306542%29.jpg • CC BY-SA 2.0 • https://creativecommons.org/licenses/by-sa/2.0
+Muzeum Tatrzańskie”, Zakopane, A-1130 M 05.jpg • Piotrekwas • https://commons.wikimedia.org/wiki/File:Muzeum_Tatrza%C5%84skie%E2%80%9D%2C_Zakopane%2C_A-1130_M_05.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Kaplica Serca Pana Jezusa na Jaszczurówce.jpg • FilipK77 • https://commons.wikimedia.org/wiki/File:Kaplica_Serca_Pana_Jezusa_na_Jaszczur%C3%B3wce.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+2020 Aquapark Zakopane, 1.jpg • Cybularny • https://commons.wikimedia.org/wiki/File:2020_Aquapark_Zakopane%2C_1.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Nosal, widok na Zakopane.jpg • Krzysztof Dudzik-Górnicki ( User:ToSter ) • https://commons.wikimedia.org/wiki/File:Nosal%2C_widok_na_Zakopane.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Kolejka na Kasprowy - panoramio (1).jpg • Tomasz Józefczak • https://commons.wikimedia.org/wiki/File:Kolejka_na_Kasprowy_-_panoramio_%281%29.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Kalatówki a1.jpg • Opioła Jerzy • https://commons.wikimedia.org/wiki/File:Kalat%C3%B3wki_a1.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Polana Strążyska a1.jpg • Opioła Jerzy • https://commons.wikimedia.org/wiki/File:Polana_Str%C4%85%C5%BCyska_a1.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Siklawica TPN.jpg • Chrumps • https://commons.wikimedia.org/wiki/File:Siklawica_TPN.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Tatry Dolina Koscieliska dron (1).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Tatry_Dolina_Koscieliska_dron_%281%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Dolina Chochołowska a22.jpg • Paweł Opioła • https://commons.wikimedia.org/wiki/File:Dolina_Chocho%C5%82owska_a22.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Rusinowa Polana a1.jpg • Opioła Jerzy • https://commons.wikimedia.org/wiki/File:Rusinowa_Polana_a1.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+Wodogrzmoty Mickiewicza-Roztoka.jpg • Chevre at Polish Wikipedia • https://commons.wikimedia.org/wiki/File:Wodogrzmoty_Mickiewicza-Roztoka.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0/
+Schronisko morskie oko 2025.jpg • Jan Majer Palikot • https://commons.wikimedia.org/wiki/File:Schronisko_morskie_oko_2025.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/deed.en
+RynekGórny-POL, Wieliczka.JPG • Mach240390 • https://commons.wikimedia.org/wiki/File:RynekG%C3%B3rny-POL%2C_Wieliczka.JPG • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+KościółŚwSebastiana-POL, Wieliczka.jpg • Mach240390 • https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82%C5%9AwSebastiana-POL%2C_Wieliczka.jpg • CC BY 4.0 • https://creativecommons.org/licenses/by/4.0
+Bialka Tatrz stacja narciarska Kotelnica 2.jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:Bialka_Tatrz_stacja_narciarska_Kotelnica_2.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Terma Bania - panoramio.jpg • Szodorai Imre [Hun] • https://commons.wikimedia.org/wiki/File:Terma_Bania_-_panoramio.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Przełom Białki a4.jpg • Jerzy Opioła • https://commons.wikimedia.org/wiki/File:Prze%C5%82om_Bia%C5%82ki_a4.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Palenica P28-1.jpg • Jerzy Opioła • https://commons.wikimedia.org/wiki/File:Palenica_P28-1.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Rafting on the Dunajec River.jpg • Jerzy Opioła • https://commons.wikimedia.org/wiki/File:Rafting_on_the_Dunajec_River.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+Szczawnica, Park Górny (HB4).jpg • Henryk Bielamowicz • https://commons.wikimedia.org/wiki/File:Szczawnica%2C_Park_G%C3%B3rny_%28HB4%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Homole a3.jpg • Jerzy Opioła • https://commons.wikimedia.org/wiki/File:Homole_a3.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+Lublin zamek 2009.jpg • Marcin Białek • https://commons.wikimedia.org/wiki/File:Lublin_zamek_2009.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Lublin, Brama Grodzka2.JPG • Krystian Cieślik • https://commons.wikimedia.org/wiki/File:Lublin%2C_Brama_Grodzka2.JPG • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Krakowska Gate (5613990184).jpg • centralniak from London, UK • https://commons.wikimedia.org/wiki/File:Krakowska_Gate_%285613990184%29.jpg • CC BY 2.0 • https://creativecommons.org/licenses/by/2.0
+Muzeum Wsi Lubelskiej (Skansen) - 28.jpg • M.Bucka • https://commons.wikimedia.org/wiki/File:Muzeum_Wsi_Lubelskiej_%28Skansen%29_-_28.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Ogród Saski w Lublinie.JPG • Tomasz Zugaj • https://commons.wikimedia.org/wiki/File:Ogr%C3%B3d_Saski_w_Lublinie.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Ogrod Botaniczny Lublin 2018-10-22 3643.jpg • Salicyna • https://commons.wikimedia.org/wiki/File:Ogrod_Botaniczny_Lublin_2018-10-22_3643.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Torun kamienice ul Kopernika 15 i 17.jpg • Pko • https://commons.wikimedia.org/wiki/File:Torun_kamienice_ul_Kopernika_15_i_17.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Toruń, Rynek Staromiejski (pomnik Kopernika) (3) (Ola Z.).JPG • Ola Zaparucha • https://commons.wikimedia.org/wiki/File:Toru%C5%84%2C_Rynek_Staromiejski_%28pomnik_Kopernika%29_%283%29_%28Ola_Z.%29.JPG • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Krzywa Wieza in Torun (5).jpg • Krzysztof Golik • https://commons.wikimedia.org/wiki/File:Krzywa_Wieza_in_Torun_%285%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Torun panorama zza Wisly 2 (cropped).jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:Torun_panorama_zza_Wisly_2_%28cropped%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Torun Okt 2019 8.jpg • Kasa Fue • https://commons.wikimedia.org/wiki/File:Torun_Okt_2019_8.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+PL gingerbread from Torun.jpg • Marcin Floryan • https://commons.wikimedia.org/wiki/File:PL_gingerbread_from_Torun.jpg • CC BY 2.5 • https://creativecommons.org/licenses/by/2.5
+Malbork Brama Mariacka.jpg • Nemo • https://commons.wikimedia.org/wiki/File:Malbork_Brama_Mariacka.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Malbork Brama Garncarska 1.jpg • Crazymaro • https://commons.wikimedia.org/wiki/File:Malbork_Brama_Garncarska_1.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Karpacz-LomnitzTalsperre-3.jpg • SchiDD • https://commons.wikimedia.org/wiki/File:Karpacz-LomnitzTalsperre-3.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+NP center.jpg • Yogi555 • https://commons.wikimedia.org/wiki/File:NP_center.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Mikołajki miasto.jpg • Monika Towiańska • https://commons.wikimedia.org/wiki/File:Miko%C5%82ajki_miasto.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Giżycko - widok na Niegocin.jpg • Muggmag • https://commons.wikimedia.org/wiki/File:Gi%C5%BCycko_-_widok_na_Niegocin.jpg • Public domain • https://creativecommons.org/publicdomain/mark/1.0/
+Krutynia.jpg • H.lopacz • https://commons.wikimedia.org/wiki/File:Krutynia.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+2018-07-07 Ogród Królewski w warszawskich Łazienkach 04.jpg • Maksym Kozlenko • https://commons.wikimedia.org/wiki/File:2018-07-07_Ogr%C3%B3d_Kr%C3%B3lewski_w_warszawskich_%C5%81azienkach_04.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Biblioteka Uniwersytecka w Warszawie 2018.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Biblioteka_Uniwersytecka_w_Warszawie_2018.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Miejski Ogrod Zoologiczny w Warszawie - Sloniarnia.JPG • Alina Zienowicz Ala z • https://commons.wikimedia.org/wiki/File:Miejski_Ogrod_Zoologiczny_w_Warszawie_-_Sloniarnia.JPG • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+RD 250615 Stacja Karpacz.jpg • R.D. - Rolf-Dresden • https://commons.wikimedia.org/wiki/File:RD_250615_Stacja_Karpacz.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+WK14 Katowice nocą.JPG • Lichen99 • https://commons.wikimedia.org/wiki/File:WK14_Katowice_noc%C4%85.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Warsaw Modlin (cropped).jpg • Rado-NDM / fotopolska.eu • https://commons.wikimedia.org/wiki/File:Warsaw_Modlin_%28cropped%29.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Terminal, Kraków Airport, 2024 (01).jpg • Bahnfrend • https://commons.wikimedia.org/wiki/File:Terminal%2C_Krak%C3%B3w_Airport%2C_2024_%2801%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Dworzec Centralny w Warszawie 2025.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Dworzec_Centralny_w_Warszawie_2025.jpg • CC BY 3.0 pl • https://creativecommons.org/licenses/by/3.0/pl/deed.en
+Zakopane stacja kolejowa dron (1).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Zakopane_stacja_kolejowa_dron_%281%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Poznań Główny (widok ogólny).JPG • Junx • https://commons.wikimedia.org/wiki/File:Pozna%C5%84_G%C5%82%C3%B3wny_%28widok_og%C3%B3lny%29.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Terminal T2 we Wrocławiu.jpg • Maciej Lulko • https://commons.wikimedia.org/wiki/File:Terminal_T2_we_Wroc%C5%82awiu.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Wrocław Dworzec Główny.jpg • Jednozgloskowiec • https://commons.wikimedia.org/wiki/File:Wroc%C5%82aw_Dworzec_G%C5%82%C3%B3wny.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Lublin Główny, budynek dworca, 21.04.2024.jpg • Szater • https://commons.wikimedia.org/wiki/File:Lublin_G%C5%82%C3%B3wny%2C_budynek_dworca%2C_21.04.2024.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/
+Pyrzowice Katowice Airport noc.JPG • Frees • https://commons.wikimedia.org/wiki/File:Pyrzowice_Katowice_Airport_noc.JPG • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Lotnisko Chopina w Warszawie 2018b.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Lotnisko_Chopina_w_Warszawie_2018b.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Estación de FFCC, Gdansk, Polonia, 2013-05-20, DD 01.jpg • Diego Delso, delso.photo • https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_FFCC%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_01.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+GDN T2 5.jpg • Andrzej Otrębski • https://commons.wikimedia.org/wiki/File:GDN_T2_5.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Zoppot-Bahnhof 20190803.jpg • Zenwort • https://commons.wikimedia.org/wiki/File:Zoppot-Bahnhof_20190803.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Gdańsk Wrzeszcz station May 2016.jpg • Chris0693 • https://commons.wikimedia.org/wiki/File:Gda%C5%84sk_Wrzeszcz_station_May_2016.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Torun Glowny (2).jpg • Kapitel • https://commons.wikimedia.org/wiki/File:Torun_Glowny_%282%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Airport Lublin (cropped).jpg • frolicsomepl • https://commons.wikimedia.org/wiki/File:Airport_Lublin_%28cropped%29.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/
+Warsaw 07-13 img36 Gdansk Station.jpg • A.Savin • https://commons.wikimedia.org/wiki/File:Warsaw_07-13_img36_Gdansk_Station.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Łódź Fabryczna, 2017 (cropped).jpg • Sebastian Glapinski platinstudio • https://commons.wikimedia.org/wiki/File:%C5%81%C3%B3d%C5%BA_Fabryczna%2C_2017_%28cropped%29.jpg • CC0 • https://creativecommons.org/publicdomain/zero/1.0/
+Terminal 3, Łódź Airport.jpg • Zorro2212 • https://commons.wikimedia.org/wiki/File:Terminal_3%2C_%C5%81%C3%B3d%C5%BA_Airport.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+Kraków Główny railway station, new platforms i, 1-3 Jan Nowak-Jeziorański square, Kraków, Poland.jpg • Zygmunt Put • https://commons.wikimedia.org/wiki/File:Krak%C3%B3w_G%C5%82%C3%B3wny_railway_station%2C_new_platforms_i%2C_1-3_Jan_Nowak-Jeziora%C5%84ski_square%2C_Krak%C3%B3w%2C_Poland.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+ESTACION DE MALBORK - panoramio.jpg • Manuel Velazquez • https://commons.wikimedia.org/wiki/File:ESTACION_DE_MALBORK_-_panoramio.jpg • CC BY 3.0 • https://creativecommons.org/licenses/by/3.0
+Poznań-Ławica (widok na terminal).JPG • Junx • https://commons.wikimedia.org/wiki/File:Pozna%C5%84-%C5%81awica_%28widok_na_terminal%29.JPG • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Dworzec Gdynia Główna (cropped).jpg • Krygor • https://commons.wikimedia.org/wiki/File:Dworzec_Gdynia_G%C5%82%C3%B3wna_%28cropped%29.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Łódź - Łódź Kaliska - 21.03.2026 08-41-05.NEF.jpg • Photographs by Radosław Drożdżewski (User:Zwiadowca21) • https://commons.wikimedia.org/wiki/File:%C5%81%C3%B3d%C5%BA_-_%C5%81%C3%B3d%C5%BA_Kaliska_-_21.03.2026_08-41-05.NEF.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Hotel Novotel Centrum w Warszawie 2019.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Hotel_Novotel_Centrum_w_Warszawie_2019.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
+Sopot (DerHexer) 2010-07-16 043.jpg • DerHexer • https://commons.wikimedia.org/wiki/File:Sopot_%28DerHexer%29_2010-07-16_043.jpg • CC BY-SA 3.0 • https://creativecommons.org/licenses/by-sa/3.0
+InterContinental z Emili Plater Warszawa.jpg • Moreio • https://commons.wikimedia.org/wiki/File:InterContinental_z_Emili_Plater_Warszawa.jpg • CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0
+Hotel Polonia Palace w Warszawie 2022.jpg • Adrian Grycuk • https://commons.wikimedia.org/wiki/File:Hotel_Polonia_Palace_w_Warszawie_2022.jpg • CC BY-SA 3.0 pl • https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en
