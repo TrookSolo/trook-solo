@@ -27,7 +27,7 @@ def api(url,params,timeout=35):
             time.sleep(delay)
 
 def label_options(p):
-    full=p['local'].strip(); names={full}; prov=PROVINCES[p['region']]
+    full=p['local'].strip(); names={full}; prov=([p['g']['pr']] if p.get('g',{}).get('pr') else PROVINCES.get(p['region'],[]))
     for pr in prov:
         # Only strip an explicit trailing province qualifier. Do not strip district or feature type.
         if norm(full).endswith(' '+norm(pr)):
@@ -40,7 +40,7 @@ def query_batch(ps):
     vals=[]
     for p in ps:
         for name in label_options(p):
-            for pr in PROVINCES[p['region']]:
+            for pr in ([p['g']['pr']] if p.get('g',{}).get('pr') else PROVINCES.get(p['region'],[])):
                 for province in [pr,pr+' ili']:
                     vals.append('('+json.dumps(p['id'])+' '+json.dumps(name,ensure_ascii=False)+'@tr '+json.dumps(province,ensure_ascii=False)+'@tr)')
     query='''SELECT DISTINCT ?pid ?item ?image WHERE {
@@ -86,7 +86,7 @@ def choose(p,entities,used,usedsha,fetch=get_commons):
     return None,'no unique reusable photo'
 
 def main():
-    c=read_json('photo-catalog.json'); missing=[p for p in places() if p['id'] not in c['exact']]; used={filekey(v['file']) for v in c['photos'].values()}; usedsha={v['sha1'] for v in c['photos'].values() if v.get('sha1')}; report=[]; start=time.monotonic(); failures=0
+    c=read_json('photo-catalog.json'); missing=[p for p in places() if not p.get('alias') and p['id'] not in c['exact']]; used={filekey(v['file']) for v in c['photos'].values()}; usedsha={v['sha1'] for v in c['photos'].values() if v.get('sha1')}; report=[]; start=time.monotonic(); failures=0
     for offset in range(0,len(missing),12):
         batch=missing[offset:offset+12]
         if time.monotonic()-start>900 or failures>=4:
@@ -102,6 +102,6 @@ def main():
             except Exception as exc: status='metadata request failed'; print(p['id'],str(exc),flush=True)
             report.append({'id':p['id'],'place':p['local'],'status':status}); print(p['id'],status,flush=True); time.sleep(.2)
         time.sleep(.8)
-    write_json('discovery-report.json',report); print(render_catalog(c),flush=True)
+    write_json('discovery-report.json',report); print(render_catalog(c,read_json('photos-local.json')),flush=True)
 
 if __name__=='__main__': main()

@@ -1,1 +1,42 @@
-const CACHE='trook-turkey-pro-smart-v15';const ASSETS=['./','./index.html','./directory.html','./style.css','./turkey.css?v=15','./data.js','./app.js?v=15','./photos.js?v=13','./photos-local.js?v=13','./photo-credits.html','./photo-review.html','./app.webmanifest','./mark.svg','./icon192.png','./icon512.png'];self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS).then(async()=>{try{let m=await fetch('./photos-local.json').then(r=>r.json());await Promise.allSettled(Object.values(m).map(p=>c.add('./'+p)))}catch{}})).then(()=>self.skipWaiting())));self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('trook-turkey-pro-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith(fetch(e.request).then(r=>{if(r.ok&&new URL(e.request.url).pathname.includes('/photos/')){let copy=r.clone();e.waitUntil(caches.open(CACHE).then(c=>c.put(e.request,copy)));}return r}).catch(()=>caches.match(e.request).then(r=>r||(e.request.mode==='navigate'?caches.match('./index.html'):Response.error()))))});
+const CACHE='trook-turkey-pro-atlas-v16-5';
+const scope = new URL(self.registration.scope);
+const prefix = 'trook-path-' + scope.pathname + '-';
+const key = prefix + CACHE;
+const files = ['./', 'index.html', 'style.css', 'leaflet.js', 'leaflet.css', 'guide.css?v=16', 'turkey.css?v=16', 'data.js?v=16', 'guide.js?v=16', 'companion.js?v=16', 'routes.js?v=16', 'app.js?v=16', 'photos.js?v=16', 'photos-local.js?v=16', 'photos-local.json', 'app.webmanifest', 'icon192.png', 'icon512.png', 'mark.svg', 'directory.html', 'photo-credits.html', 'photo-review.html', 'sources.html'];
+async function install() {
+  const c = await caches.open(key);
+  await c.addAll(files.map(p => new Request(new URL(p, scope), {
+    cache: 'reload'
+  })));
+  const photos = Object.values(await (await c.match('photos-local.json')).json());
+  // Never block the guide if the browser only has enough storage for part of the gallery.
+  for (let i = 0; i < photos.length; i += 10) await Promise.allSettled(photos.slice(i, i + 10).map(p => c.add(p)));
+  await self.skipWaiting()
+}
+self.addEventListener('install', e => e.waitUntil(install()));
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  for (const k of await caches.keys())
+    if (k.startsWith(prefix) && k !== key) await caches.delete(k);
+  await self.clients.claim()
+})()));
+self.addEventListener('fetch', e => {
+  let req = e.request,
+    u = new URL(req.url);
+  if (req.method !== 'GET' || u.origin !== scope.origin || !u.pathname.startsWith(scope.pathname)) return;
+  e.respondWith((async () => {
+    const c = await caches.open(key);
+    const hit = await c.match(req, {
+      ignoreSearch: req.mode === 'navigate'
+    });
+    if (hit) return hit;
+    try {
+      const r = await fetch(req);
+      if (r.ok && u.pathname.includes('/photos/')) try {
+        await c.put(req, r.clone())
+      } catch {}
+      return r
+    } catch {
+      return req.mode === 'navigate' ? (await c.match('index.html') || Response.error()) : Response.error()
+    }
+  })())
+});

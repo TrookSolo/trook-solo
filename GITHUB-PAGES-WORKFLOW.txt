@@ -1,53 +1,167 @@
 name: Publish TROOK with photos
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
+    inputs:
+      retry_failed:
+        description: 'Retry failed photos instead of the next 10 new photos'
+        type: boolean
+        required: false
+        default: false
 permissions:
   contents: read
   pages: write
   id-token: write
 concurrency:
   group: trook-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: python -m pip install Pillow
-      - name: Find additional exact photo sources
-        run: python discover_photos.py
-      - name: Search Wikimedia Commons for all remaining destinations
-        run: python commons_bulk.py
-      - name: Restore previously downloaded image files
-        uses: actions/cache@v4
+      - name: Recover previous photo cache on first batch
+        if: hashFiles('photo-batch-progress.json') == ''
+        uses: actions/cache/restore@v4
         with:
           path: photos
           key: trook-webp-v7-${{ hashFiles('photo-catalog.json') }}
           restore-keys: |
             trook-webp-v7-
-      - name: Download photos and make WebP files
-        run: python download_photos.py
-      - uses: actions/configure-pages@v5
-      - name: Assemble website
+      - name: Download next 10 photos
+        env:
+          RETRY_FAILED: ${{ inputs.retry_failed }}
         run: |
-          mkdir -p _site
-          cp index.html directory.html photo-credits.html style.css turkey.css data.js app.js photos.js photos-local.js photos-local.json photo-coverage.json photo-catalog.json photo-review.html app.webmanifest sw.js mark.svg icon192.png icon512.png licenses.txt .nojekyll _site/
-          if [ -d photos ]; then mkdir -p _site/photos; find photos -maxdepth 1 -name '*.webp' -exec cp {} _site/photos/ \; ; fi
-      - name: Save complete website and photo reports
+          python - <<'PYTHON'
+          import hashlib, json, os
+          from pathlib import Path
+          from PIL import Image
+          import download_photos as downloader
+          from photo_tools import ROOT, read_json, write_json, render_catalog
+
+          catalog = read_json('photo-catalog.json')
+          folder = ROOT / 'photos'
+          folder.mkdir(exist_ok=True)
+          state_path = ROOT / 'photo-batch-progress.json'
+          state = json.loads(state_path.read_text(encoding='utf-8')) if state_path.exists() else {}
+
+          def identity(x):
+              return hashlib.sha256((x['source']+'\n'+x['original']).encode('utf-8')).hexdigest()
+
+          # Process destination images first, then any other catalog records.
+          order = list(dict.fromkeys([k for keys in catalog['exact'].values() for k in keys] + list(catalog['photos'])))
+
+          def inventory():
+              local, seen, duplicates = {}, {}, {}
+              for k in order:
+                  x = catalog['photos'][k]
+                  target, stamp = folder/(k+'.webp'), folder/(k+'.source')
+                  if not target.exists(): continue
+                  try:
+                      if stamp.read_text(encoding='utf-8').strip() != identity(x): continue
+                      with Image.open(target) as im: im.verify()
+                      digest = hashlib.sha256(target.read_bytes()).hexdigest()
+                      if digest in seen:
+                          duplicates[k] = seen[digest]
+                          continue
+                      seen[digest] = k
+                      local[k] = 'photos/'+target.name
+                  except (OSError, ValueError, SyntaxError): pass
+              return local, duplicates
+
+          before, dup = inventory()
+          for k, original in dup.items():
+              state[k] = {'identity': identity(catalog['photos'][k]), 'status':'failed', 'error':'duplicate image of '+original}
+          retry = os.environ.get('RETRY_FAILED','false').lower() == 'true'
+          def was_failed(k):
+              x = state.get(k,{})
+              return x.get('identity') == identity(catalog['photos'][k]) and x.get('status') == 'failed'
+
+          pending = [k for k in order if k not in before and not was_failed(k) and not (folder/(k+'.webp')).exists()]
+          failed = [k for k in order if k not in before and was_failed(k) and not (folder/(k+'.webp')).exists()]
+          batch = (failed if retry else pending)[:10]
+          print(f'Attempting {len(batch)} photo records: {batch}',flush=True)
+          if batch:
+              # Reuse the project's existing downloader without replacing the full catalog.
+              subset = {**catalog, 'photos':{k:catalog['photos'][k] for k in batch}, 'exact':{}}
+              downloader.read_json = lambda name: subset if name=='photo-catalog.json' else read_json(name)
+              downloader.render_catalog = lambda c, local: {'batch_downloads':len(local)}
+              # Only the final report should appear in the GitHub step summary.
+              summary = os.environ.pop('GITHUB_STEP_SUMMARY',None)
+              try: downloader.main()
+              finally:
+                  if summary: os.environ['GITHUB_STEP_SUMMARY'] = summary
+              errors = read_json('download-report.json').get('failed',{})
+              after, duplicates = inventory()
+              for k in batch:
+                  success = k in after
+                  state[k] = {'identity':identity(catalog['photos'][k]), 'status':'ok' if success else 'failed', 'error':'' if success else ('duplicate image of '+duplicates[k] if k in duplicates else errors.get(k,'No valid local image'))}
+
+          local, duplicates = inventory()
+          # Do not serve a duplicate as another destination's picture, even via remote fallback.
+          # Preserve the original repository catalog; only the publication copy is filtered.
+          publication = {**catalog, 'exact':{p:[k for k in ks if k not in duplicates] for p,ks in catalog['exact'].items()}}
+          publication['exact'] = {p:ks for p,ks in publication['exact'].items() if ks}
+          for k in duplicates:
+              state[k] = {'identity':identity(catalog['photos'][k]),'status':'failed','error':'duplicate image of '+duplicates[k]}
+          for k in local:
+              state.setdefault(k, {'identity':identity(catalog['photos'][k]), 'status':'ok', 'error':''})
+          write_json('photo-batch-progress.json', state)
+          coverage = render_catalog(publication,local)
+          write_json('download-report.json',{'batch':batch,'batch_success':sum(k in local for k in batch),'failed':{k:state[k]['error'] for k in order if k not in local and was_failed(k)},'duplicates':duplicates,'coverage':coverage})
+          remaining = sum(k not in local and not was_failed(k) for k in order)
+          failed_count = sum(k not in local and was_failed(k) for k in order)
+          lines = [f'Batch attempted: {len(batch)}',f'Batch successful: {sum(k in local for k in batch)}',f'All local photos: {len(local)} / {len(order)}',f'Destinations with local photo: {coverage["destinations_with_local_photo"]} / {coverage["destinations_total"]}',f'Not attempted / pending: {remaining}',f'Failed (retry separately): {failed_count}']
+          print('\n'.join(lines),flush=True)
+          if os.environ.get('GITHUB_STEP_SUMMARY'):
+              with open(os.environ['GITHUB_STEP_SUMMARY'],'a',encoding='utf-8') as f: f.write('## TROOK photo batch\n\n'+'\n'.join('- '+line for line in lines)+'\n')
+          PYTHON
+      - name: Save photo files and progress to repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add photo-batch-progress.json
+          if [ -n "$(find photos -type f -name '*.webp' -print -quit)" ]; then
+            git add -- photos/*.webp photos/*.source
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'Save TROOK photo batch'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - name: Assemble complete website
+        run: |
+          mkdir -p _site/photos
+          cp index.html sources.html osm-data.json leaflet.js leaflet.css Leaflet-LICENSE.txt guide.css guide.js routes.js companion.js directory.html photo-credits.html style.css turkey.css data.js app.js photos.js photos-local.js photos-local.json photo-coverage.json photo-catalog.json photo-review.html app.webmanifest sw.js mark.svg icon192.png icon512.png licenses.txt .nojekyll _site/
+          python - <<'PYTHON'
+          import json, pathlib, shutil, hashlib, re
+          root = pathlib.Path('_site')
+          manifest = root/'photos-local.json'
+          for p in json.loads(manifest.read_text()).values():
+              shutil.copy2(p, root/p)
+          sw = root/'sw.js'
+          version = hashlib.sha256(b''.join(p.read_bytes() for p in sorted(root.iterdir()) if p.is_file())).hexdigest()[:16]
+          sw.write_text(re.sub(r"const CACHE='[^']+'", "const CACHE='trook-turkey-pro-batch-"+version+"'", sw.read_text(), count=1))
+          PYTHON
+      - name: Save website and photo reports
         uses: actions/upload-artifact@v4
         with:
           name: TROOK-ready-website
           path: |
             _site/
-            discovery-report.json
             download-report.json
-            commons-discovery-report.json
+            photo-batch-progress.json
           include-hidden-files: true
       - uses: actions/upload-pages-artifact@v3
         with:

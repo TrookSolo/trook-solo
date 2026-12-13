@@ -16,7 +16,7 @@ for k in ['123','128','129','121']: OVERRIDES.pop(k,None)
 
 def has(s,phrase): return bool(phrase) and (' '+norm(phrase)+' ') in (' '+norm(s)+' ')
 def provinces(p):
-    allowed=PROVINCES[p['region']]
+    allowed=([p['g']['pr']] if p.get('g',{}).get('pr') else PROVINCES.get(p['region'],[]))
     if p['id'] in OVERRIDES: return OVERRIDES[p['id']]
     text=p['local']+' '+p['desc']
     exact=[x for x in allowed if has(text,x)]
@@ -79,7 +79,7 @@ def review_page(report):
     (ROOT/'photo-review.html').write_text('<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>استكمال مكتبة الصور | TROOK</title><style>body{font-family:system-ui;background:#0b1220;color:#eef2f7;margin:0}main{max-width:900px;margin:auto;padding:24px}a{color:#e4c779}h2{font-size:1.1rem;margin:0}.item{border:1px solid #32425b;background:#142033;border-radius:15px;padding:16px;margin:12px 0}.links{display:flex;gap:15px;flex-wrap:wrap}p,small{color:#c5cede}input{box-sizing:border-box;width:100%;font:inherit;padding:12px;border-radius:9px}li{margin:12px 0}</style></head><body><main><a href="index.html">← الرئيسية</a><h1>مكتبة الصور: البحث والاستكمال</h1><p>النتائج المقترحة هنا للبحث والمراجعة، وليست صوراً معتمدة للوجهة. لا تُعرض أي صورة لوجهة مختلفة. البحث يعتمد على الاسم التركي والمحافظة.</p><input type="search" placeholder="ابحث بالاسم العربي أو التركي" aria-label="بحث" oninput="document.querySelectorAll(\'.item\').forEach(x=>x.hidden=!x.textContent.toLowerCase().includes(this.value.toLowerCase()))">'+''.join(sections)+'</main></body></html>',encoding='utf-8')
 
 def main(offline=False):
-    c=read_json('photo-catalog.json'); missing=[p for p in places() if p['id'] not in c['exact']]; used={filekey(x['file']) for x in c['photos'].values()}; hashes={x['sha1'] for x in c['photos'].values() if x.get('sha1')}; report=[]; start=time.monotonic(); failure_streak=0
+    c=read_json('photo-catalog.json'); missing=[p for p in places() if not p.get('alias') and p['id'] not in c['exact']]; used={filekey(x['file']) for x in c['photos'].values()}; hashes={x['sha1'] for x in c['photos'].values() if x.get('sha1')}; report=[]; start=time.monotonic(); failure_streak=0
     for p in missing:
         r={'id':p['id'],'name':p['name'],'place':p['local'],'links':urls(p),'candidates':[],'status':'لم يبدأ البحث الشبكي'}; report.append(r)
         if offline:continue
@@ -113,7 +113,7 @@ def main(offline=False):
             failure_streak+=1;r['status']='تعذر البحث؛ يمكن إعادة المحاولة';r['error']=str(exc)
         print(p['id'],r['status'],flush=True)
     write_json('commons-discovery-report.json',report);review_page(report)
-    if not offline: print(render_catalog(c),flush=True)
+    if not offline: print(render_catalog(c,read_json('photos-local.json')),flush=True)
 
 if __name__=='__main__':
     import sys

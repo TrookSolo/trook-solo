@@ -12,11 +12,11 @@ def main():
         identity=hashlib.sha256((x['source']+'\n'+x['original']).encode('utf-8')).hexdigest()
         try:
             if time.monotonic()-start>1200 and not target.exists(): raise TimeoutError('build photo download time limit')
-            if target.exists() and (not stamp.exists() or stamp.read_text(encoding='utf-8').strip()!=identity): target.unlink()
+            if target.exists() and (not stamp.exists() or stamp.read_text(encoding='utf-8').strip()!=identity): raise ValueError('Existing image retained for manual source review')
             if target.exists():
                 try:
                     with Image.open(target) as im: im.verify()
-                except Exception: target.unlink()
+                except Exception: raise ValueError('Existing file retained for manual inspection')
             if not target.exists():
                 last=ValueError('no usable source')
                 # Prefer the catalogued thumbnail and canonical Commons API resolver; then original.
@@ -36,7 +36,7 @@ def main():
                 if last is not None: raise last
             digest=hashlib.sha256(target.read_bytes()).hexdigest()
             if digest in hashes:
-                duplicates.add(k); target.unlink(); stamp.unlink(missing_ok=True); raise ValueError('duplicate image content of '+hashes[digest])
+                duplicates.add(k); raise ValueError('duplicate image content of '+hashes[digest])
             hashes[digest]=k; local[k]='photos/'+target.name; print('OK',k,flush=True)
         except Exception as exc: failed[k]=str(exc); print('UNAVAILABLE',k,str(exc),flush=True)
         time.sleep(.35)

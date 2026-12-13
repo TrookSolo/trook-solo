@@ -1144,7 +1144,8 @@
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/K%C4%B1rklareli_Vize.jpg/960px-K%C4%B1rklareli_Vize.jpg",
       "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/K%C4%B1rklareli_Vize.jpg/960px-K%C4%B1rklareli_Vize.jpg",
       "original": "https://upload.wikimedia.org/wikipedia/commons/c/cf/K%C4%B1rklareli_Vize.jpg",
-      "match": "source-reviewed"
+      "match": "source-reviewed",
+      "reviewNote": "صورة للمحيط محفوظة في الأرشيف، لا تظهر كصورة للمكان."
     },
     "review119": {
       "file": "Tekirdağ Kartaltepe Natural Park.jpg",
@@ -1643,12 +1644,13 @@
       "author": "nevzat demir",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-      "title": "جدول زيتينلي في إدرميت، 2011",
+      "title": "مجرى زيتينلي، وليس مركز القرية",
       "source": "https://commons.wikimedia.org/wiki/File:Zeytinli_%C3%A7ay%C4%B1_-_panoramio.jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Zeytinli_%C3%A7ay%C4%B1_-_panoramio.jpg/960px-Zeytinli_%C3%A7ay%C4%B1_-_panoramio.jpg",
       "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Zeytinli_%C3%A7ay%C4%B1_-_panoramio.jpg/960px-Zeytinli_%C3%A7ay%C4%B1_-_panoramio.jpg",
       "original": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Zeytinli_%C3%A7ay%C4%B1_-_panoramio.jpg",
-      "match": "source-reviewed"
+      "match": "source-reviewed",
+      "reviewNote": "صورة للمحيط محفوظة في الأرشيف، لا تظهر كصورة للمكان."
     },
     "review13": {
       "file": "Binkılıç evi güzel bahçe - panoramio.jpg",
@@ -1925,6 +1927,594 @@
         "description": "Commons category Göksu Nature Park, Bolu Province"
       },
       "match": "manual-metadata"
+    },
+    "wp0": {
+      "file": "Damlataş Cave.jpg",
+      "author": "BillBl",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Damlata%C5%9F_Cave.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Damlata%C5%9F_Cave.jpg/960px-Damlata%C5%9F_Cave.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/90/Damlata%C5%9F_Cave.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Damlata%C5%9F_Cave.jpg/960px-Damlata%C5%9F_Cave.jpg",
+      "match": "commons-auto",
+      "title": "مغارة داملا تاش"
+    },
+    "wp10": {
+      "file": "Manavgat waterfall by tomgensler.JPG",
+      "author": "Thomas Gensler",
+      "license": "CC BY-SA 2.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+      "source": "https://commons.wikimedia.org/wiki/File:Manavgat_waterfall_by_tomgensler.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Manavgat_waterfall_by_tomgensler.JPG/960px-Manavgat_waterfall_by_tomgensler.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/Manavgat_waterfall_by_tomgensler.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Manavgat_waterfall_by_tomgensler.JPG/960px-Manavgat_waterfall_by_tomgensler.JPG",
+      "match": "commons-auto",
+      "title": "شلال مانافغات"
+    },
+    "wp1006": {
+      "file": "Camlica Tower.jpg",
+      "author": "Korybiko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Camlica_Tower.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Camlica_Tower.jpg/960px-Camlica_Tower.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Camlica_Tower.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Camlica_Tower.jpg/960px-Camlica_Tower.jpg",
+      "match": "commons-auto",
+      "title": "برج تشامليجا"
+    },
+    "wp1019": {
+      "file": "Miniatürk genel görünüm.JPG",
+      "author": "VikiPicture",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Miniat%C3%BCrk_genel_g%C3%B6r%C3%BCn%C3%BCm.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Miniat%C3%BCrk_genel_g%C3%B6r%C3%BCn%C3%BCm.JPG/960px-Miniat%C3%BCrk_genel_g%C3%B6r%C3%BCn%C3%BCm.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Miniat%C3%BCrk_genel_g%C3%B6r%C3%BCn%C3%BCm.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Miniat%C3%BCrk_genel_g%C3%B6r%C3%BCn%C3%BCm.JPG/960px-Miniat%C3%BCrk_genel_g%C3%B6r%C3%BCn%C3%BCm.JPG",
+      "match": "commons-auto",
+      "title": "مينيا تورك"
+    },
+    "wp1032": {
+      "file": "Narlıgöl Krater Gölü.jpg",
+      "author": "Dilara YAŞAROĞLU",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Narl%C4%B1g%C3%B6l_Krater_G%C3%B6l%C3%BC.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Narl%C4%B1g%C3%B6l_Krater_G%C3%B6l%C3%BC.jpg/960px-Narl%C4%B1g%C3%B6l_Krater_G%C3%B6l%C3%BC.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Narl%C4%B1g%C3%B6l_Krater_G%C3%B6l%C3%BC.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Narl%C4%B1g%C3%B6l_Krater_G%C3%B6l%C3%BC.jpg/960px-Narl%C4%B1g%C3%B6l_Krater_G%C3%B6l%C3%BC.jpg",
+      "match": "commons-auto",
+      "title": "نارلي غول"
+    },
+    "wp1042": {
+      "file": "Halfeti - Rumkale.jpg",
+      "author": "Argilli",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Halfeti_-_Rumkale.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Halfeti_-_Rumkale.jpg/960px-Halfeti_-_Rumkale.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Halfeti_-_Rumkale.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Halfeti_-_Rumkale.jpg/960px-Halfeti_-_Rumkale.jpg",
+      "match": "commons-auto",
+      "title": "قلعة الروم"
+    },
+    "wp1048": {
+      "file": "Asansor From Ground Level Izmir Turkey.jpg",
+      "author": "Ergener",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Asansor_From_Ground_Level_Izmir_Turkey.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Asansor_From_Ground_Level_Izmir_Turkey.jpg/960px-Asansor_From_Ground_Level_Izmir_Turkey.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Asansor_From_Ground_Level_Izmir_Turkey.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Asansor_From_Ground_Level_Izmir_Turkey.jpg/960px-Asansor_From_Ground_Level_Izmir_Turkey.jpg",
+      "match": "commons-auto",
+      "title": "مصعد إزمير التاريخي"
+    },
+    "wp105": {
+      "file": "Yozgat-çamlığı-milli-parkı.jpg",
+      "author": "Sevdeartun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Yozgat-%C3%A7aml%C4%B1%C4%9F%C4%B1-milli-park%C4%B1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Yozgat-%C3%A7aml%C4%B1%C4%9F%C4%B1-milli-park%C4%B1.jpg/960px-Yozgat-%C3%A7aml%C4%B1%C4%9F%C4%B1-milli-park%C4%B1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Yozgat-%C3%A7aml%C4%B1%C4%9F%C4%B1-milli-park%C4%B1.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Yozgat-%C3%A7aml%C4%B1%C4%9F%C4%B1-milli-park%C4%B1.jpg/960px-Yozgat-%C3%A7aml%C4%B1%C4%9F%C4%B1-milli-park%C4%B1.jpg",
+      "match": "commons-auto",
+      "title": "منتزه يوزغات تشامليغي"
+    },
+    "wp1050": {
+      "file": "Zeynel Bey Mausoleum, Hasankeyf.jpg",
+      "author": "Htkava",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zeynel_Bey_Mausoleum%2C_Hasankeyf.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Zeynel_Bey_Mausoleum%2C_Hasankeyf.jpg/960px-Zeynel_Bey_Mausoleum%2C_Hasankeyf.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Zeynel_Bey_Mausoleum%2C_Hasankeyf.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Zeynel_Bey_Mausoleum%2C_Hasankeyf.jpg/960px-Zeynel_Bey_Mausoleum%2C_Hasankeyf.jpg",
+      "match": "commons-auto",
+      "title": "زهينهل بهي توربهسي"
+    },
+    "wp1057": {
+      "file": "DALYAN-KAUNOS - panoramio.jpg",
+      "author": "HALUK COMERTEL",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:DALYAN-KAUNOS_-_panoramio.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/DALYAN-KAUNOS_-_panoramio.jpg/960px-DALYAN-KAUNOS_-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2f/DALYAN-KAUNOS_-_panoramio.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/DALYAN-KAUNOS_-_panoramio.jpg/960px-DALYAN-KAUNOS_-_panoramio.jpg",
+      "match": "commons-auto",
+      "title": "كاونوس"
+    },
+    "wp11": {
+      "file": "ZeytintasiMagaraGirisi.jpg",
+      "author": "Vincent Vega",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:ZeytintasiMagaraGirisi.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/ZeytintasiMagaraGirisi.jpg/960px-ZeytintasiMagaraGirisi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/ZeytintasiMagaraGirisi.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/ZeytintasiMagaraGirisi.jpg/960px-ZeytintasiMagaraGirisi.jpg",
+      "match": "commons-auto",
+      "title": "مغارة زيتون داشي"
+    },
+    "wp1126": {
+      "file": "Sardis Temple of Artemis columns at east end from SW (1991).jpg",
+      "author": "Mark Landon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Sardis_Temple_of_Artemis_columns_at_east_end_from_SW_%281991%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Sardis_Temple_of_Artemis_columns_at_east_end_from_SW_%281991%29.jpg/960px-Sardis_Temple_of_Artemis_columns_at_east_end_from_SW_%281991%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/Sardis_Temple_of_Artemis_columns_at_east_end_from_SW_%281991%29.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sardis_Temple_of_Artemis_columns_at_east_end_from_SW_%281991%29.jpg/960px-Sardis_Temple_of_Artemis_columns_at_east_end_from_SW_%281991%29.jpg",
+      "match": "commons-auto",
+      "title": "ساردهس ارتهميس تابيناغي"
+    },
+    "wp113": {
+      "file": "Ardahan şeytan kale.jpg",
+      "author": "Karagozerkan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ardahan_%C5%9Feytan_kale.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Ardahan_%C5%9Feytan_kale.jpg/960px-Ardahan_%C5%9Feytan_kale.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Ardahan_%C5%9Feytan_kale.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Ardahan_%C5%9Feytan_kale.jpg/960px-Ardahan_%C5%9Feytan_kale.jpg",
+      "match": "commons-auto",
+      "title": "قلعة شهيتان"
+    },
+    "wp1131": {
+      "file": "Gaziantep zoo.jpg",
+      "author": "Kanliercan",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaziantep_zoo.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Gaziantep_zoo.jpg/960px-Gaziantep_zoo.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Gaziantep_zoo.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gaziantep_zoo.jpg/960px-Gaziantep_zoo.jpg",
+      "match": "commons-auto",
+      "title": "غازيانتهب هايفانات باهتشهسي"
+    },
+    "wp114": {
+      "file": "Kuyuluk.jpg",
+      "author": "Özdenozdemir",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuyuluk.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Kuyuluk.jpg/960px-Kuyuluk.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Kuyuluk.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kuyuluk.jpg/960px-Kuyuluk.jpg",
+      "match": "commons-auto",
+      "title": "منتزه كويولوك"
+    },
+    "wp1143": {
+      "file": "Tripolis on the Meander, Lydia, Turkey (19499394805).jpg",
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg/960px-Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg/960px-Tripolis_on_the_Meander%2C_Lydia%2C_Turkey_%2819499394805%29.jpg",
+      "match": "commons-auto",
+      "title": "تريبوليس انتيك كهنت"
+    },
+    "wp1149": {
+      "file": "Vialand Theme Park, İstanbul p3.jpg",
+      "author": "VikiPicture",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Vialand_Theme_Park%2C_%C4%B0stanbul_p3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Vialand_Theme_Park%2C_%C4%B0stanbul_p3.jpg/960px-Vialand_Theme_Park%2C_%C4%B0stanbul_p3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/94/Vialand_Theme_Park%2C_%C4%B0stanbul_p3.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Vialand_Theme_Park%2C_%C4%B0stanbul_p3.jpg/960px-Vialand_Theme_Park%2C_%C4%B0stanbul_p3.jpg",
+      "match": "commons-auto",
+      "title": "ملاهي فيالاند"
+    },
+    "wp1157": {
+      "file": "Eflatunpinar.jpg",
+      "author": "Noumenon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eflatunpinar.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Eflatunpinar.jpg/960px-Eflatunpinar.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Eflatunpinar.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Eflatunpinar.jpg/960px-Eflatunpinar.jpg",
+      "match": "commons-auto",
+      "title": "هفلاتونبينار"
+    },
+    "wp1176": {
+      "file": "Kaklık Mağarası.jpg",
+      "author": "Gülhan Nurhan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kakl%C4%B1k_Ma%C4%9Faras%C4%B1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Kakl%C4%B1k_Ma%C4%9Faras%C4%B1.jpg/960px-Kakl%C4%B1k_Ma%C4%9Faras%C4%B1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/da/Kakl%C4%B1k_Ma%C4%9Faras%C4%B1.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Kakl%C4%B1k_Ma%C4%9Faras%C4%B1.jpg/960px-Kakl%C4%B1k_Ma%C4%9Faras%C4%B1.jpg",
+      "match": "commons-auto",
+      "title": "مغارة كاكليك"
+    },
+    "wp12": {
+      "file": "Karain.JPG",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Karain.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Karain.JPG/960px-Karain.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/12/Karain.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Karain.JPG/960px-Karain.JPG",
+      "match": "commons-auto",
+      "title": "كهف كارين"
+    },
+    "wp126": {
+      "file": "Osmancık Koyunbaba Bridge - night.jpg",
+      "author": "Yesilordek",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Osmanc%C4%B1k_Koyunbaba_Bridge_-_night.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Osmanc%C4%B1k_Koyunbaba_Bridge_-_night.jpg/960px-Osmanc%C4%B1k_Koyunbaba_Bridge_-_night.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/Osmanc%C4%B1k_Koyunbaba_Bridge_-_night.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Osmanc%C4%B1k_Koyunbaba_Bridge_-_night.jpg/960px-Osmanc%C4%B1k_Koyunbaba_Bridge_-_night.jpg",
+      "match": "commons-auto",
+      "title": "جسر كويونبابا"
+    },
+    "wp133": {
+      "file": "Şahruh Köprüsü.jpg",
+      "author": "Arfonzo",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%C5%9Eahruh_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/%C5%9Eahruh_K%C3%B6pr%C3%BCs%C3%BC.jpg/960px-%C5%9Eahruh_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/54/%C5%9Eahruh_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/%C5%9Eahruh_K%C3%B6pr%C3%BCs%C3%BC.jpg/960px-%C5%9Eahruh_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "match": "commons-auto",
+      "title": "جسر شاهروه"
+    },
+    "wp134": {
+      "file": "Cesnigir paradise3.jpg",
+      "author": "Egeasln",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cesnigir_paradise3.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Cesnigir_paradise3.jpg/960px-Cesnigir_paradise3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Cesnigir_paradise3.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cesnigir_paradise3.jpg/960px-Cesnigir_paradise3.jpg",
+      "match": "commons-auto",
+      "title": "جسر تشهشنيغير"
+    },
+    "wp148": {
+      "file": "Babaeski Koprusu.JPG",
+      "author": "Yabancı",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Babaeski_Koprusu.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Babaeski_Koprusu.JPG/960px-Babaeski_Koprusu.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Babaeski_Koprusu.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Babaeski_Koprusu.JPG/960px-Babaeski_Koprusu.JPG",
+      "match": "commons-auto",
+      "title": "جسر باباهسكي"
+    },
+    "wp15": {
+      "file": "Myra Rock Tombs.jpg",
+      "author": "Saffron Blaze",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Myra_Rock_Tombs.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Myra_Rock_Tombs.jpg/960px-Myra_Rock_Tombs.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/db/Myra_Rock_Tombs.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Myra_Rock_Tombs.jpg/960px-Myra_Rock_Tombs.jpg",
+      "match": "commons-auto",
+      "title": "آثار ميرا"
+    },
+    "wp16": {
+      "file": "Nimara Cave 09.JPG",
+      "author": "Snow in July",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Nimara_Cave_09.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Nimara_Cave_09.JPG/960px-Nimara_Cave_09.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Nimara_Cave_09.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Nimara_Cave_09.JPG/960px-Nimara_Cave_09.JPG",
+      "match": "commons-auto",
+      "title": "مغارة نيمارا"
+    },
+    "wp17": {
+      "file": "GÜNPINAR ŞELALESİ.jpg",
+      "author": "Eminesozen",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%9CNPINAR_%C5%9EELALES%C4%B0.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/G%C3%9CNPINAR_%C5%9EELALES%C4%B0.jpg/960px-G%C3%9CNPINAR_%C5%9EELALES%C4%B0.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/20/G%C3%9CNPINAR_%C5%9EELALES%C4%B0.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/G%C3%9CNPINAR_%C5%9EELALES%C4%B0.jpg/960px-G%C3%9CNPINAR_%C5%9EELALES%C4%B0.jpg",
+      "match": "commons-auto",
+      "title": "شلال غونبينار"
+    },
+    "wp18": {
+      "file": "Kars, castello, veduta 01.jpg",
+      "author": "Francesco Bini",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Kars%2C_castello%2C_veduta_01.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kars%2C_castello%2C_veduta_01.jpg/960px-Kars%2C_castello%2C_veduta_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Kars%2C_castello%2C_veduta_01.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Kars%2C_castello%2C_veduta_01.jpg/960px-Kars%2C_castello%2C_veduta_01.jpg",
+      "match": "commons-auto",
+      "title": "قلعة كارس"
+    },
+    "wp20": {
+      "file": "Erfelek Şelaleleri.jpg",
+      "author": "BZC",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Erfelek_%C5%9Eelaleleri.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Erfelek_%C5%9Eelaleleri.jpg/960px-Erfelek_%C5%9Eelaleleri.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Erfelek_%C5%9Eelaleleri.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Erfelek_%C5%9Eelaleleri.jpg/960px-Erfelek_%C5%9Eelaleleri.jpg",
+      "match": "commons-auto",
+      "title": "شلالات إرفيليك تاتليجا"
+    },
+    "wp21": {
+      "file": "Arslantepe7.jpg",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Arslantepe7.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Arslantepe7.jpg/960px-Arslantepe7.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Arslantepe7.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Arslantepe7.jpg/960px-Arslantepe7.jpg",
+      "match": "commons-auto",
+      "title": "تل أرسلان تيبيه"
+    },
+    "wp24": {
+      "file": "Castle in Mamure, Anamur, Turkey from the Sea.jpg",
+      "author": "Beñat Irasuegi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg/960px-Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg/960px-Castle_in_Mamure%2C_Anamur%2C_Turkey_from_the_Sea.jpg",
+      "match": "commons-auto",
+      "title": "قلعة ماموره"
+    },
+    "wp32": {
+      "file": "SilifkeKale4.jpg",
+      "author": "Klaus-Peter Simon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:SilifkeKale4.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/SilifkeKale4.jpg/960px-SilifkeKale4.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/57/SilifkeKale4.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/SilifkeKale4.jpg/960px-SilifkeKale4.jpg",
+      "match": "commons-auto",
+      "title": "قلعة سيليفكه"
+    },
+    "wp34": {
+      "file": "Amasya Kalesi 01.jpg",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Amasya_Kalesi_01.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Amasya_Kalesi_01.jpg/960px-Amasya_Kalesi_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Amasya_Kalesi_01.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Amasya_Kalesi_01.jpg/960px-Amasya_Kalesi_01.jpg",
+      "match": "commons-auto",
+      "title": "قلعة اماسيا"
+    },
+    "wp35": {
+      "file": "Ballica-magarasi 109064.jpg",
+      "author": "Ümit1991",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ballica-magarasi_109064.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Ballica-magarasi_109064.jpg/960px-Ballica-magarasi_109064.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ballica-magarasi_109064.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Ballica-magarasi_109064.jpg/960px-Ballica-magarasi_109064.jpg",
+      "match": "commons-auto",
+      "title": "مغارة بالليجا"
+    },
+    "wp38": {
+      "file": "Altınbesik.jpg",
+      "author": "Masis Usenmez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alt%C4%B1nbesik.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Alt%C4%B1nbesik.jpg/960px-Alt%C4%B1nbesik.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/53/Alt%C4%B1nbesik.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Alt%C4%B1nbesik.jpg/960px-Alt%C4%B1nbesik.jpg",
+      "match": "commons-auto",
+      "title": "مغارة التينبهشيك"
+    },
+    "wp39": {
+      "file": "61750 Altındere-Maçka-Trabzon, Turkey - panoramio (18).jpg",
+      "author": "Ben Bender",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:61750_Alt%C4%B1ndere-Ma%C3%A7ka-Trabzon%2C_Turkey_-_panoramio_%2818%29.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/61750_Alt%C4%B1ndere-Ma%C3%A7ka-Trabzon%2C_Turkey_-_panoramio_%2818%29.jpg/960px-61750_Alt%C4%B1ndere-Ma%C3%A7ka-Trabzon%2C_Turkey_-_panoramio_%2818%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f4/61750_Alt%C4%B1ndere-Ma%C3%A7ka-Trabzon%2C_Turkey_-_panoramio_%2818%29.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/61750_Alt%C4%B1ndere-Ma%C3%A7ka-Trabzon%2C_Turkey_-_panoramio_%2818%29.jpg/960px-61750_Alt%C4%B1ndere-Ma%C3%A7ka-Trabzon%2C_Turkey_-_panoramio_%2818%29.jpg",
+      "match": "commons-auto",
+      "title": "منتزه وادي ألتين ديره الوطني"
+    },
+    "wp4": {
+      "file": "Faruk Yalcin Zoo Kocaeli.JPG",
+      "author": "Elelicht",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Faruk_Yalcin_Zoo_Kocaeli.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Faruk_Yalcin_Zoo_Kocaeli.JPG/960px-Faruk_Yalcin_Zoo_Kocaeli.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Faruk_Yalcin_Zoo_Kocaeli.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Faruk_Yalcin_Zoo_Kocaeli.JPG/960px-Faruk_Yalcin_Zoo_Kocaeli.JPG",
+      "match": "commons-auto",
+      "title": "حديقة فاروق يالتشين للحيوانات والنباتات"
+    },
+    "wp47": {
+      "file": "Spil National Park - Spil Milli Parkı.jpg",
+      "author": "Okansoyluturk",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Spil_National_Park_-_Spil_Milli_Park%C4%B1.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Spil_National_Park_-_Spil_Milli_Park%C4%B1.jpg/960px-Spil_National_Park_-_Spil_Milli_Park%C4%B1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Spil_National_Park_-_Spil_Milli_Park%C4%B1.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Spil_National_Park_-_Spil_Milli_Park%C4%B1.jpg/960px-Spil_National_Park_-_Spil_Milli_Park%C4%B1.jpg",
+      "match": "commons-auto",
+      "title": "منتزه سبيل داغي"
+    },
+    "wp49": {
+      "file": "Niğde kalesi ve saat kulesi.jpg",
+      "author": "UFUK MERAL https://www.facebook.com/ufukmerall",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg/960px-Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg/960px-Ni%C4%9Fde_kalesi_ve_saat_kulesi.jpg",
+      "match": "commons-auto",
+      "title": "قلعة نيغده"
+    },
+    "wp50": {
+      "file": "Hapsiyaş Köprüsü.jpg",
+      "author": "Musdafayldz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Hapsiya%C5%9F_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Hapsiya%C5%9F_K%C3%B6pr%C3%BCs%C3%BC.jpg/960px-Hapsiya%C5%9F_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/00/Hapsiya%C5%9F_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Hapsiya%C5%9F_K%C3%B6pr%C3%BCs%C3%BC.jpg/960px-Hapsiya%C5%9F_K%C3%B6pr%C3%BCs%C3%BC.jpg",
+      "match": "commons-auto",
+      "title": "جسر كيريمتلي"
+    },
+    "wp53": {
+      "file": "Elif Şelalesi.jpg",
+      "author": "Uefeyik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Elif_%C5%9Eelalesi.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Elif_%C5%9Eelalesi.jpg/960px-Elif_%C5%9Eelalesi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/Elif_%C5%9Eelalesi.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Elif_%C5%9Eelalesi.jpg/960px-Elif_%C5%9Eelalesi.jpg",
+      "match": "commons-auto",
+      "title": "شلال هليف"
+    },
+    "wp54": {
+      "file": "Canyon Kapıkaya, Adana 01.jpg",
+      "author": "Zeynel Cebeci",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Canyon_Kap%C4%B1kaya%2C_Adana_01.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Canyon_Kap%C4%B1kaya%2C_Adana_01.jpg/960px-Canyon_Kap%C4%B1kaya%2C_Adana_01.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Canyon_Kap%C4%B1kaya%2C_Adana_01.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Canyon_Kap%C4%B1kaya%2C_Adana_01.jpg/960px-Canyon_Kap%C4%B1kaya%2C_Adana_01.jpg",
+      "match": "commons-auto",
+      "title": "وادي كابيكايا"
+    },
+    "wp58": {
+      "file": "Dara P1030851 20080424091200.JPG",
+      "author": "Nevit Dilmen",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dara_P1030851_20080424091200.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Dara_P1030851_20080424091200.JPG/960px-Dara_P1030851_20080424091200.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/65/Dara_P1030851_20080424091200.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Dara_P1030851_20080424091200.JPG/960px-Dara_P1030851_20080424091200.JPG",
+      "match": "commons-auto",
+      "title": "مدينة دارا الأثرية"
+    },
+    "wp63": {
+      "file": "DJI 0206 Güllük Mountain National Park.jpg",
+      "author": "Anna Stavenskaya",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:DJI_0206_G%C3%BCll%C3%BCk_Mountain_National_Park.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/DJI_0206_G%C3%BCll%C3%BCk_Mountain_National_Park.jpg/960px-DJI_0206_G%C3%BCll%C3%BCk_Mountain_National_Park.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/DJI_0206_G%C3%BCll%C3%BCk_Mountain_National_Park.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/DJI_0206_G%C3%BCll%C3%BCk_Mountain_National_Park.jpg/960px-DJI_0206_G%C3%BCll%C3%BCk_Mountain_National_Park.jpg",
+      "match": "commons-auto",
+      "title": "منتزه غوللوك داغي"
+    },
+    "wp75": {
+      "file": "Harput kalesi-Harput-Elazığ - panoramio.jpg",
+      "author": "HALUK COMERTEL",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Harput_kalesi-Harput-Elaz%C4%B1%C4%9F_-_panoramio.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Harput_kalesi-Harput-Elaz%C4%B1%C4%9F_-_panoramio.jpg/960px-Harput_kalesi-Harput-Elaz%C4%B1%C4%9F_-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Harput_kalesi-Harput-Elaz%C4%B1%C4%9F_-_panoramio.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Harput_kalesi-Harput-Elaz%C4%B1%C4%9F_-_panoramio.jpg/960px-Harput_kalesi-Harput-Elaz%C4%B1%C4%9F_-_panoramio.jpg",
+      "match": "commons-auto",
+      "title": "قلعة هاربوت"
+    },
+    "wp8": {
+      "file": "Eingang Wasserfall Kursunlu.JPG",
+      "author": "The original uploader was Callipides at German Wikipedia . ( Original text: de:Benutzer:Callipides )",
+      "license": "CC BY-SA 2.0 DE",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eingang_Wasserfall_Kursunlu.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Eingang_Wasserfall_Kursunlu.JPG/960px-Eingang_Wasserfall_Kursunlu.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/16/Eingang_Wasserfall_Kursunlu.JPG",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Eingang_Wasserfall_Kursunlu.JPG/960px-Eingang_Wasserfall_Kursunlu.JPG",
+      "match": "commons-auto",
+      "title": "شلال كورشونلو"
+    },
+    "wp81": {
+      "file": "The Ionic Stoa of Miletus.jpg",
+      "author": "Hamed Kholdi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Ionic_Stoa_of_Miletus.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Ionic_Stoa_of_Miletus.jpg/960px-The_Ionic_Stoa_of_Miletus.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Ionic_Stoa_of_Miletus.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Ionic_Stoa_of_Miletus.jpg/960px-The_Ionic_Stoa_of_Miletus.jpg",
+      "match": "commons-auto",
+      "title": "آثار ميلهت"
+    },
+    "wp83": {
+      "file": "Zerzevan kalesi.jpg",
+      "author": "Mihrirojin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zerzevan_kalesi.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Zerzevan_kalesi.jpg/960px-Zerzevan_kalesi.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Zerzevan_kalesi.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Zerzevan_kalesi.jpg/960px-Zerzevan_kalesi.jpg",
+      "match": "commons-auto",
+      "title": "قلعة زهرزهفان"
+    },
+    "wp87": {
+      "file": "Malabadibridge.jpg",
+      "author": "Dyrt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Malabadibridge.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Malabadibridge.jpg/960px-Malabadibridge.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/84/Malabadibridge.jpg",
+      "alternate": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Malabadibridge.jpg/960px-Malabadibridge.jpg",
+      "match": "commons-auto",
+      "title": "جسر مالابادي"
     }
   },
   "exact": {
@@ -2207,9 +2797,6 @@
     "359": [
       "review359"
     ],
-    "84": [
-      "review84"
-    ],
     "119": [
       "review119"
     ],
@@ -2333,9 +2920,6 @@
     "7": [
       "review7"
     ],
-    "354": [
-      "review354"
-    ],
     "13": [
       "review13"
     ],
@@ -2398,6 +2982,156 @@
     ],
     "115": [
       "review115"
+    ],
+    "a0": [
+      "wp0"
+    ],
+    "a10": [
+      "wp10"
+    ],
+    "1006": [
+      "wp1006"
+    ],
+    "1019": [
+      "wp1019"
+    ],
+    "1032": [
+      "wp1032"
+    ],
+    "1042": [
+      "wp1042"
+    ],
+    "1048": [
+      "wp1048"
+    ],
+    "a105": [
+      "wp105"
+    ],
+    "1050": [
+      "wp1050"
+    ],
+    "1057": [
+      "wp1057"
+    ],
+    "a11": [
+      "wp11"
+    ],
+    "1126": [
+      "wp1126"
+    ],
+    "a113": [
+      "wp113"
+    ],
+    "1131": [
+      "wp1131"
+    ],
+    "a114": [
+      "wp114"
+    ],
+    "1143": [
+      "wp1143"
+    ],
+    "1149": [
+      "wp1149"
+    ],
+    "1157": [
+      "wp1157"
+    ],
+    "1176": [
+      "wp1176"
+    ],
+    "a12": [
+      "wp12"
+    ],
+    "a126": [
+      "wp126"
+    ],
+    "a133": [
+      "wp133"
+    ],
+    "a134": [
+      "wp134"
+    ],
+    "a148": [
+      "wp148"
+    ],
+    "a15": [
+      "wp15"
+    ],
+    "a16": [
+      "wp16"
+    ],
+    "a17": [
+      "wp17"
+    ],
+    "a18": [
+      "wp18"
+    ],
+    "a20": [
+      "wp20"
+    ],
+    "a21": [
+      "wp21"
+    ],
+    "a24": [
+      "wp24"
+    ],
+    "a32": [
+      "wp32"
+    ],
+    "a34": [
+      "wp34"
+    ],
+    "a35": [
+      "wp35"
+    ],
+    "a38": [
+      "wp38"
+    ],
+    "a39": [
+      "wp39"
+    ],
+    "a4": [
+      "wp4"
+    ],
+    "a47": [
+      "wp47"
+    ],
+    "a49": [
+      "wp49"
+    ],
+    "a50": [
+      "wp50"
+    ],
+    "a53": [
+      "wp53"
+    ],
+    "a54": [
+      "wp54"
+    ],
+    "a58": [
+      "wp58"
+    ],
+    "a63": [
+      "wp63"
+    ],
+    "a75": [
+      "wp75"
+    ],
+    "a8": [
+      "wp8"
+    ],
+    "a81": [
+      "wp81"
+    ],
+    "a83": [
+      "wp83"
+    ],
+    "a87": [
+      "wp87"
+    ],
+    "385": [
+      "sudusen"
     ]
   },
   "regions": {
@@ -2415,7 +3149,16 @@
     "11": "bilecik",
     "12": "musa",
     "13": "assos",
-    "14": "ayvalik"
+    "14": "ayvalik",
+    "19": "wp47",
+    "20": "wp16",
+    "21": "wp0",
+    "22": "wp24",
+    "23": "wp49",
+    "24": "wp20",
+    "25": "wp39",
+    "26": "wp17",
+    "27": "wp58"
   },
   "categories": {
     "جبال ومرتفعات": "uludag",
