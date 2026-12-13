@@ -1,0 +1,52 @@
+{
+  "belgrad": {
+    "identity": "d3cd207ceb0e72bb964b2a8e5b523f017b4d7c53861a2adb02694c83f97487f8",
+    "status": "ok",
+    "error": ""
+  },
+  "polonez": {
+    "identity": "d137401fbd6ec807018060b2fe64b84c519dd614377b3feee39707c318ff5607",
+    "status": "ok",
+    "error": ""
+  },
+  "polonez2": {
+    "identity": "836215d0e2201f7a64c03320d137f6108bdc713d36f434dec6c4febac3231ad8",
+    "status": "ok",
+    "error": ""
+  },
+  "ballikayalar": {
+    "identity": "a5d6a3ae9eb3a7b3cc44f22c9f379b4335685b998acd34440cc3e27794638698",
+    "status": "ok",
+    "error": ""
+  },
+  "ballikayalar2": {
+    "identity": "60547d29bd2e5bb52833e029dcc2b3a57d4a8c24ff343d5cbce3e7dd496bb456",
+    "status": "ok",
+    "error": ""
+  },
+  "sapanca": {
+    "identity": "3c316d851f483a71e0296ed65685526f8fe46933c06355197b9c0f5ec1492f79",
+    "status": "ok",
+    "error": ""
+  },
+  "sapanca2": {
+    "identity": "208edf40da78e7ac445d10700a78083109766896c61a6d32c65cfca75b9f8469",
+    "status": "ok",
+    "error": ""
+  },
+  "aydinpinar": {
+    "identity": "8283bf2656996cbabe3854f5340b4a25637c2e2225b6f3a6f234724b38c465ba",
+    "status": "ok",
+    "error": ""
+  },
+  "fakilli": {
+    "identity": "750b2f50c0054c87c33b83e267573c0cee1a808e4d7c7c4a94bba15c3ee0f5a8",
+    "status": "ok",
+    "error": ""
+  },
+  "akcakoca": {
+    "identity": "c44df3a2dccac22704d7e7fe039fc5854bd3cde35351a47e9b6f1f3d9ca52327",
+    "status": "ok",
+    "error": ""
+  }
+}
